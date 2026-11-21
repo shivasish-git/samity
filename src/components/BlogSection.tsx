@@ -28,8 +28,8 @@ export const BlogSection: React.FC = () => {
       date: isBengali ? 'বার্ষিক বুলেটিন' : 'Annual Bulletin',
       readTime: isBengali ? '৪ মিনিট পাঠ' : '4 min read',
       excerpt: isBengali
-        ? '১৯৫৬ সালে জমি ক্রয়ের পর পুনর্নির্মিত চারতলা কেন্দ্রীয় কার্যালয় ভবনে গ্রামীণ ছাত্রছাত্রীদের আবাসিক ব্যবস্থা করা হয় এবং সমাজের সদস্যদের জন্য অতিথি কক্ষ (Guest Room) সুবিধা রয়েছে।'
-        : 'Established in our four-storeyed Central Office purchased in 1956, residential hostel arrangements are made for rural students pursuing higher degrees in Kolkata, along with a Guest Room facility for community members.',
+        ? '১৯৫৬ সালে প্রাথমিকভাবে একতলা ভবন হিসেবে প্রতিষ্ঠিত হয়ে সময়ের সাথে সাথে চারতলা ভবনে উন্নীত আমাদের কেন্দ্রীয় কার্যালয়ে ৩২ জন ছাত্র ও ২০ জন ছাত্রীর ছাত্রাবাস আবাসন এবং সমাজের সদস্যদের জন্য অতিথি কক্ষের (Guest Room) সুবিধা রয়েছে।'
+        : 'Initially established as a single-storey building in 1956 and gradually expanded over the years into a four-storey Central Office, providing hostel accommodation for 32 boys and 20 girls (female wing added in 2018) alongside a Guest Room facility for community members.',
       source: isBengali ? 'ছাত্রকল্যাণ ও ছাত্রাবাস উপ-সমিতি' : 'Student Hostel Sub-Committee'
     },
     {
@@ -152,8 +152,8 @@ export const BlogSection: React.FC = () => {
                 </p>
                 <p>
                   {isBengali
-                    ? 'বঙ্গীয় সাহা সমিতি (শুঁড়ি সমাজ) ১৯৩৬-৩৭ সালে প্রতিষ্ঠার পর থেকে অবিচলভাবে সমাজের স্বার্থে কাজ করে চলেছে। ১৯৫০ সালে ড. আম্বেদকর কর্তৃক সংবিধানে তপশিলি জাতিতে অন্তর্ভুক্তি এবং ১৯৫৬ সালে ৫২বি ইন্ডিয়ান মিরর স্ট্রিটে স্থায়ী কেন্দ্রীয় কার্যালয় ভবন ক্রয়ের পর থেকে সমাজ সংস্কার, প্রকাশনা ও গ্রামীণ ছাত্রাবাসে আবাসিক ব্যবস্থা করা এবং সমাজের সদস্যদের জন্য অতিথি কক্ষ (Guest Room) পরিচালনার ধারাবাহিকতা বজায় রয়েছে।'
-                    : 'Since its foundation in 1936-37, Bangiya Saha Samity (Sunri Samaj) has relentlessly served the community. Following constitutional inclusion in 1950 by Dr. Ambedkar and acquiring 52B Indian Mirror Street in 1956, our 4-storeyed Central Office continues to publish periodicals, make residential arrangements for the rural student hostel, make Guest Room facilities available for community members, and advance female higher education.'}
+                    ? 'বঙ্গীয় সাহা সমিতি (শুঁড়ি সমাজ) ১৯৩৬-৩৭ সালে প্রতিষ্ঠার পর থেকে অবিচলভাবে সমাজের স্বার্থে কাজ করে চলেছে। ১৯৫০ সালে ড. আম্বেদকর কর্তৃক সংবিধানে তপশিলি জাতিতে অন্তর্ভুক্তি এবং ১৯৫৬ সালে ৫২বি ইন্ডিয়ান মিরর স্ট্রিটে প্রাথমিকভাবে একতলা ভবন হিসেবে কেন্দ্রীয় কার্যালয় প্রতিষ্ঠার পর সময়ের সাথে সাথে এটি চারতলা ভবনে উন্নীত হয়েছে—যেখানে ৩২ জন ছাত্র ও ২০ জন ছাত্রীর ছাত্রাবাস আবাসন ও সমাজের সদস্যদের জন্য অতিথি কক্ষ (Guest Room) পরিচালনার ধারাবাহিকতা বজায় রয়েছে।'
+                    : 'Since its foundation in 1936-37, Bangiya Saha Samity (Sunri Samaj) has relentlessly served the community. Following constitutional inclusion in 1950 by Dr. Ambedkar and initially establishing our Central Office as a single-storey building at 52B Indian Mirror Street in 1956—gradually expanded over the years into a four-storey building—the Samity continues to publish periodicals, provide hostel accommodation for 32 boys and 20 girls, offer Guest Room facilities for community members, and advance female higher education.'}
                 </p>
               </div>
 

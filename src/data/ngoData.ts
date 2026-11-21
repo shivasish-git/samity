@@ -85,8 +85,8 @@ export const HISTORICAL_MILESTONES = [
     bengaliTitle: 'ড. আম্বেদকর কর্তৃক সংবিধানে অন্তর্ভুক্তি ও ৫২বি ইন্ডিয়ান মিরর স্ট্রিট ক্রয়',
     location: 'Constitution of India & 52B Indian Mirror St, Kol-13',
     bengaliLocation: 'ভারতের সংবিধান ও ৫২বি ইন্ডিয়ান মিরর স্ট্রিট, কোল-১৩',
-    description: 'In 1950, the chief architect of the Indian Constitution, Babasaheb Dr. B. R. Ambedkar, reaffirmed our inclusion in the Scheduled Caste list. Later in 1956, our classification was listed as "Sunri (Excluding Saha)". Around that time, with financial assistance of well-wishers and community families, a parcel of land with a single room was purchased at 52B, Indian Mirror Street, Kolkata – 700013 (Opposite G.D. Hospital, Taltala). Within a few years, a four-storey building was erected, serving as the Central Office where hostel arrangements for rural students and Guest Room facilities for community members are made.',
-    bengaliDescription: '১৯৫০ সালে ভারতীয় সংবিধানের প্রধান রূপকার বাবাসাহেব ড. বি. আর. আম্বেদকর শুঁড়ি সম্প্রদায়কে তপশিলি জাতি তালিকায় অন্তর্ভুক্ত করেন। ১৯৫৬ সালে সংশোধনের পর শ্রেণিবিন্যাস হয় "Sunri (Excluding Saha)"। একই সময়ে সমাজের সদস্যদের আর্থিক সহায়তায় ৫২বি, ইন্ডিয়ান মিরর স্ট্রিটে (জি.ডি. হাসপাতালের বিপরীতে, তালতলা) এক কামরাসহ জমি ক্রয় করা হয় ও চারতলা ভবন নির্মাণ করে কেন্দ্রীয় কার্যালয়, ছাত্রাবাস ও সমাজের সদস্যদের জন্য অতিথি কক্ষের ব্যবস্থা করা হয়।',
+    description: 'In 1950, the chief architect of the Indian Constitution, Babasaheb Dr. B. R. Ambedkar, reaffirmed our inclusion in the Scheduled Caste list. Later in 1956, our classification was listed as "Sunri (Excluding Saha)". In 1956, with financial assistance from well-wishers and community families, our Central Office was initially established as a single-storey building at 52B, Indian Mirror Street, Kolkata – 700013 (Opposite G.D. Hospital, Taltala). Over the years, it was gradually expanded and developed into a four-storey building, providing hostel accommodation for 32 boys and 20 girls (with a dedicated female wing introduced in 2018) alongside a Guest Room facility for community members.',
+    bengaliDescription: '১৯৫০ সালে ভারতীয় সংবিধানের প্রধান রূপকার বাবাসাহেব ড. বি. আর. আম্বেদকর শুঁড়ি সম্প্রদায়কে তপশিলি জাতি তালিকায় অন্তর্ভুক্ত করেন। ১৯৫৬ সালে সংশোধনের পর শ্রেণিবিন্যাস হয় "Sunri (Excluding Saha)"। ১৯৫৬ সালে সমাজের সদস্যদের আর্থিক সহায়তায় ৫২বি, ইন্ডিয়ান মিরর স্ট্রিটে (জি.ডি. হাসপাতালের বিপরীতে, তালতলা) আমাদের কেন্দ্রীয় কার্যালয় প্রাথমিকভাবে একতলা ভবন হিসেবে প্রতিষ্ঠিত হয়। সময়ের সাথে সাথে এটি ক্রমশ সম্প্রসারিত ও উন্নত হয়ে চারতলা ভবনে পরিণত হয়, যেখানে ৩২ জন ছাত্র ও ২০ জন ছাত্রীর জন্য ছাত্রাবাসের আবাসন ব্যবস্থা (২০১৮ সালে পৃথক ছাত্রী শাখা চালু হয়) এবং সমাজের সদস্যদের জন্য অতিথি কক্ষের (Guest Room) সুবিধা রয়েছে।',
     badge: 'Ambedkar & Central Office',
     bengaliBadge: 'ড. আম্বেদকর ও ৫২বি ভবন'
   },
@@ -628,15 +628,16 @@ export const LEADERSHIP_MEMBERS = [
   },
   {
     id: 'adv-krishna-kanta-saha',
-    name: 'Krishna Kanta Saha (Kesto Da)',
-    bengaliName: 'কৃষ্ণ কান্ত সাহা (কেষ্ট দা)',
+    name: 'Krishna Kanta Saha',
+    bengaliName: 'কৃষ্ণ কান্ত সাহা',
     role: 'Chief Advisor',
     bengaliRole: 'প্রধান উপদেষ্টা',
     tier: 'Advisory' as const,
     bio: 'Affectionately known across the community as "Kesto Da", serving as Chief Advisor with decades of selfless service for community unity, student hostel support, and social welfare.',
     bengaliBio: 'সমগ্র সমাজে বিশিষ্ট অভিভাবক "কেষ্ট দা" নামে পরিচিত প্রধান উপদেষ্টা; দীর্ঘদিন ধরে সমাজের ঐক্য, ছাত্রকল্যাণ ও অধিকার রক্ষায় নিরলস ভূমিকা পালন করছেন।',
     contactNote: 'Advisory Board, Bangiya Saha Samity',
-    imageUrl: DEFAULT_MEMBER_AVATAR
+    imageUrl: '/assets/aistudio/Krishna_Kant_eb02b819.png',
+    imagePosition: '50% 15%'
   },
 
   // 2. Central Office Bearers
@@ -723,7 +724,8 @@ export const LEADERSHIP_MEMBERS = [
     bio: 'Supports statutory audit reconciliations, banking transactions, and annual financial statements.',
     bengaliBio: 'সহকারী কোষাধ্যক্ষ হিসেবে ব্যাংক লেনদেন, বার্ষিক আর্থিক বিবরণী ও অডিট কার্যক্রমে সহযোগিতা করেন।',
     contactNote: 'Finance Desk, Kolkata',
-    imageUrl: DEFAULT_MEMBER_AVATAR
+    imageUrl: '/assets/aistudio/Mrinal_Saha_269c4fc7.png',
+    imagePosition: '50% 10%'
   },
 
   // 3. Vice Presidents
@@ -962,14 +964,14 @@ export const CULTURAL_HERITAGE_ITEMS = [
     details: [
       'Inclusion under The Constitution (Scheduled Castes) Order, 1950',
       'Later codified in 1956 as Sunri (Excluding Saha) following state re-organizations',
-      'Establishment of the permanent Central Office at 52B Indian Mirror Street in 1956',
-      'Four-storey building construction funded through community donations and well-wishers'
+      'Initial establishment of the Central Office as a single-storey building at 52B Indian Mirror Street in 1956',
+      'Gradual expansion over the years into a four-storey building funded through community donations and well-wishers'
     ],
     bengaliDetails: [
       '১৯৫০ সালের সংবিধান আদেশে তপশিলি জাতির স্বীকৃতি',
       '১৯৫৬ সালে রাজ্য পুনর্গঠনের পর শ্রেণীবিভাগ সংরক্ষণ',
-      '১৯৫৬ সালে সদস্যদের সহযোগিতায় ৫২বি ইন্ডিয়ান মিরর স্ট্রিটে স্থায়ী জমি ক্রয়',
-      'চারতলা ভবন নির্মাণ ও স্থায়ী কেন্দ্রীয় কার্যালয় প্রতিষ্ঠা'
+      '১৯৫৬ সালে সদস্যদের সহযোগিতায় ৫২বি ইন্ডিয়ান মিরর স্ট্রিটে প্রাথমিকভাবে একতলা ভবন হিসেবে কেন্দ্রীয় কার্যালয় প্রতিষ্ঠা',
+      'সময়ের সাথে সাথে ক্রমশ সম্প্রসারণ ও উন্নয়নের মাধ্যমে চারতলা ভবনে রূপান্তর'
     ],
     imageUrl: 'https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=800&q=80'
   },

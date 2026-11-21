@@ -114,8 +114,8 @@ export const SuccessStories: React.FC<SuccessStoriesProps> = ({ onDonateClick })
               </h3>
               <p className="text-sm text-emerald-100/90 leading-relaxed max-w-3xl">
                 {isBengali
-                  ? '১৯৫৬ সালে জমি ক্রয়ের পর সমাজের দানশীল ও প্রখ্যাত সদস্যদের অবদানে পুনর্নির্মিত চারতলা কেন্দ্রীয় কার্যালয় ভবন। ৩য় তলায় কলকাতা বিশ্ববিদ্যালয়ের বিভিন্ন কলেজে অধ্যয়নরত গ্রামীণ ছাত্রছাত্রীদের জন্য আবাসিক ব্যবস্থা করা হয় এবং সমাজের সদস্যদের জন্য অতিথি কক্ষ (Guest Room) সুবিধা রয়েছে।'
-                  : 'Purchased in 1956 through contributions from philanthropic and eminent community members and reconstructed into a 4-storeyed Central Office. Residential hostel arrangements are made for rural students pursuing higher education in Kolkata (with special priority for female higher education), alongside a Guest Room facility for community members.'}
+                  ? '১৯৫৬ সালে সমাজের দানশীল ও প্রখ্যাত সদস্যদের অবদানে প্রাথমিকভাবে একতলা ভবন হিসেবে প্রতিষ্ঠিত হয়ে সময়ের সাথে সাথে ক্রমশ চারতলা ভবনে সম্প্রসারিত আমাদের কেন্দ্রীয় কার্যালয়। এখানে ৩২ জন ছাত্র ও ২০ জন ছাত্রীর ছাত্রাবাসের আবাসন ব্যবস্থা (২০১৮ সালে পৃথক ছাত্রী শাখা চালু হয়) এবং সমাজের সদস্যদের জন্য অতিথি কক্ষের (Guest Room) সুবিধা রয়েছে।'
+                  : 'Initially established in 1956 as a single-storey building through contributions from philanthropic and eminent community members, and gradually expanded over the years into a four-storey Central Office providing hostel accommodation for 32 boys and 20 girls (with a dedicated female wing introduced in 2018), alongside a Guest Room facility for community members.'}
               </p>
             </div>
 

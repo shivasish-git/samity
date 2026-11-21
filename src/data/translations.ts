@@ -87,7 +87,7 @@ export const TRANSLATIONS = {
     metrics: [
       { label: 'Historic Foundation', value: '1936-37', subtext: 'Maa Jagat Janani Temple, 77 Maniktala St' },
       { label: 'SC Constitutional Recognition', value: '1950', subtext: 'Included by Dr. Baba Saheb Ambedkar' },
-      { label: 'Central Office Acquired', value: '1956', subtext: '4-Storeyed Building, 52B Indian Mirror St' },
+      { label: 'Central Office Established', value: '1956', subtext: '52B Indian Mirror St (Expanded to 4 Storeys)' },
       { label: 'Hostel & Guest Room', value: '32 Boys & 20 Girls', subtext: 'Hostel Accommodation & Member Guest Room' },
     ],
 
@@ -197,7 +197,7 @@ export const TRANSLATIONS = {
     metrics: [
       { label: 'ঐতিহাসিক প্রতিষ্ঠা', value: '১৯৩৬-৩৭', subtext: 'মা জগৎ জননী মন্দির, ৭৭ মানিকতলা স্ট্রিট' },
       { label: 'সংবিধানে তপশিলি স্বীকৃতি', value: '১৯৫০', subtext: 'ড. বাবাসাহেব আম্বেদকর কর্তৃক সংবিধানে অন্তর্ভুক্ত' },
-      { label: 'স্থায়ী কেন্দ্রীয় কার্যালয়', value: '১৯৫৬', subtext: '৪ তলা ভবন, ৫২বি ইন্ডিয়ান মিরর স্ট্রিট' },
+      { label: 'স্থায়ী কেন্দ্রীয় কার্যালয়', value: '১৯৫৬', subtext: '৫২বি ইন্ডিয়ান মিরর স্ট্রিট (ক্রমে চারতলা ভবনে উন্নীত)' },
       { label: 'ছাত্রাবাস ও অতিথি কক্ষ', value: '৩২ ছাত্র ও ২০ ছাত্রী', subtext: 'আবাসিক ছাত্রাবাস ও সদস্যদের জন্য অতিথি কক্ষ' },
     ],
 
@@ -438,7 +438,7 @@ export const LOCALIZED_MILESTONES: Record<Language, LocalizedMilestone[]> = {
       year: '1950 & 1956',
       title: 'Dr. Ambedkar SC Inclusion & 52B Indian Mirror St Purchase',
       location: '52B, Indian Mirror Street, Kolkata – 700013 (Opp. G.D. Hospital)',
-      description: 'In 1950, Babasaheb Dr. B. R. Ambedkar reaffirmed our inclusion in the Scheduled Caste list. Later in 1956, our classification was listed as "Sunri (Excluding Saha)". Around that time, with financial assistance of well-wishers and community families, a parcel of land with a single room was purchased at 52B, Indian Mirror Street, Kolkata – 700013 (Opposite G.D. Hospital, Taltala). Within a few years, a four-storey building was erected, serving as our Central Office where rural student hostel arrangements and a Guest Room facility for community members are maintained.',
+      description: 'In 1950, Babasaheb Dr. B. R. Ambedkar reaffirmed our inclusion in the Scheduled Caste list. Later in 1956, our classification was listed as "Sunri (Excluding Saha)". In 1956, with financial assistance from well-wishers and community families, our Central Office was initially established as a single-storey building at 52B, Indian Mirror Street, Kolkata – 700013 (Opposite G.D. Hospital, Taltala). Over the years, it was gradually expanded and developed into a four-storey building, providing hostel accommodation for 32 boys and 20 girls (with a dedicated female wing introduced in 2018) alongside a Guest Room facility for community members.',
       badge: 'Ambedkar & 52B Property'
     },
     {
@@ -476,7 +476,7 @@ export const LOCALIZED_MILESTONES: Record<Language, LocalizedMilestone[]> = {
       year: '১৯৫০ ও ১৯৫৬',
       title: 'ড. আম্বেদকর কর্তৃক সংবিধানে অন্তর্ভুক্তি ও ৫২বি ইন্ডিয়ান মিরর স্ট্রিট ক্রয়',
       location: '৫২বি, ইন্ডিয়ান মিরর স্ট্রিট, কলকাতা – ৭০০০১৩ (জি.ডি. হাসপাতালের বিপরীতে)',
-      description: '১৯৫০ সালে সংবিধানের প্রধান রূপকার বাবাসাহেব ড. বি. আর. আম্বেদকর শুঁড়ি সম্প্রদায়কে তপশিলি জাতি তালিকায় অন্তর্ভুক্ত করেন। ১৯৫৬ সালে সংশোধনের পর শ্রেণিবিন্যাস হয় "Sunri (Excluding Saha)"। একই সময়ে সমাজের সদস্যদের আর্থিক সহায়তায় ৫২বি, ইন্ডিয়ান মিরর স্ট্রিটে (জি.ডি. হাসপাতালের বিপরীতে, তালতলা) এক কামরাসহ জমি ক্রয় করে চারতলা ভবন নির্মাণ, কেন্দ্রীয় কার্যালয়, ছাত্রাবাসের আবাসিক ব্যবস্থা ও সমাজের সদস্যদের জন্য অতিথি কক্ষ (Guest Room) চালু হয়।',
+      description: '১৯৫০ সালে সংবিধানের প্রধান রূপকার বাবাসাহেব ড. বি. আর. আম্বেদকর শুঁড়ি সম্প্রদায়কে তপশিলি জাতি তালিকায় অন্তর্ভুক্ত করেন। ১৯৫৬ সালে সংশোধনের পর শ্রেণিবিন্যাস হয় "Sunri (Excluding Saha)"। ১৯৫৬ সালে সমাজের সদস্যদের আর্থিক সহায়তায় ৫২বি, ইন্ডিয়ান মিরর স্ট্রিটে (জি.ডি. হাসপাতালের বিপরীতে, তালতলা) আমাদের কেন্দ্রীয় কার্যালয় প্রাথমিকভাবে একতলা ভবন হিসেবে প্রতিষ্ঠিত হয়। সময়ের সাথে সাথে এটি ক্রমশ সম্প্রসারিত ও উন্নত হয়ে চারতলা ভবনে পরিণত হয়, যেখানে ৩২ জন ছাত্র ও ২০ জন ছাত্রীর ছাত্রাবাসের আবাসন ব্যবস্থা (২০১৮ সালে পৃথক ছাত্রী শাখা চালু হয়) ও সমাজের সদস্যদের জন্য অতিথি কক্ষের (Guest Room) সুবিধা রয়েছে।',
       badge: 'ড. আম্বেদকর ও ৫২বি ভবন'
     },
     {
@@ -584,7 +584,7 @@ export const LOCALIZED_LEGAL_FAQS: Record<Language, LocalizedLegalFAQ[]> = {
       id: 'faq-3',
       articleOrAct: '52B Indian Mirror Street Hostel & Guest Room',
       question: 'How does the Student Hostel operate, and is a Guest Room facility available?',
-      answer: 'Acquired in 1956 and located at 52B, Indian Mirror Street (opposite G.D. Hospital, Taltala), the four-storeyed Central Office building provides a dedicated hostel accommodation facility for 32 boys & 20 girls pursuing college and university studies in Kolkata (with a separate female wing introduced in 2018), alongside a Guest Room facility for community members visiting Kolkata.',
+      answer: 'Initially established as a single-storey building in 1956 at 52B, Indian Mirror Street (opposite G.D. Hospital, Taltala) and gradually expanded over the years into a four-storey building, our Central Office provides hostel accommodation for 32 boys and 20 girls pursuing college and university studies in Kolkata (with a dedicated female wing introduced in 2018), alongside a Guest Room facility for community members visiting Kolkata.',
       practicalStep: 'Eligible students and community members seeking hostel or Guest Room accommodation can apply directly at our Central Office.'
     },
     {
@@ -622,7 +622,7 @@ export const LOCALIZED_LEGAL_FAQS: Record<Language, LocalizedLegalFAQ[]> = {
       id: 'faq-3',
       articleOrAct: '৫২বি ইন্ডিয়ান মিরর স্ট্রিট ছাত্রাবাস ও অতিথি কক্ষ',
       question: 'সম্প্রসারিত ছাত্রাবাস কীভাবে পরিচালিত হয় এবং অতিথি কক্ষের কী কী সুবিধা রয়েছে?',
-      answer: '১৯৫৬ সালে প্রতিষ্ঠিত ৫২বি, ইন্ডিয়ান মিরর স্ট্রিটে (জি.ডি. হাসপাতালের বিপরীতে, তালতলা) অবস্থিত চারতলা কেন্দ্রীয় কার্যালয় ভবনে গ্রামীণ শিক্ষার্থীদের জন্য ৩২ জন ছাত্র ও ২০ জন ছাত্রীর ছাত্রাবাসের আবাসিক ব্যবস্থা রয়েছে (২০১৮ সালে ছাত্রীদের জন্য পৃথক শাখা চালু হয়েছে) এবং সমাজের সদস্যদের জন্য অতিথি কক্ষের (Guest Room) সুবিধা উপলব্ধ রয়েছে।',
+      answer: '১৯৫৬ সালে ৫২বি, ইন্ডিয়ান মিরর স্ট্রিটে (জি.ডি. হাসপাতালের বিপরীতে, তালতলা) প্রাথমিকভাবে একতলা ভবন হিসেবে প্রতিষ্ঠিত হয়ে সময়ের সাথে সাথে চারতলা ভবনে সম্প্রসারিত আমাদের কেন্দ্রীয় কার্যালয়ে ৩২ জন ছাত্র ও ২০ জন ছাত্রীর জন্য ছাত্রাবাসের আবাসন ব্যবস্থা রয়েছে (২০১৮ সালে ছাত্রীদের জন্য পৃথক শাখা চালু হয়) এবং সমাজের সদস্যদের জন্য অতিথি কক্ষের (Guest Room) সুবিধা উপলব্ধ রয়েছে।',
       practicalStep: 'উচ্চশিক্ষার জন্য আগ্রহী ছাত্রছাত্রী ও অতিথি কক্ষ ব্যবহারের জন্য সমাজের সদস্যরা সরাসরি কেন্দ্রীয় কার্যালয়ে আবেদন করতে পারেন।'
     },
     {

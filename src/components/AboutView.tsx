@@ -104,8 +104,8 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate }) => {
             </p>
             <p>
               {isBengali
-                ? '১৯৫৬ সালে সমিতির নেতৃবৃন্দ ও সমাজের দানশীল ও প্রখ্যাত ব্যক্তিবর্গের সহায়তায় কলকাতার ৫২বি ইন্ডিয়ান মিরর স্ট্রিটে নিজস্ব জমিতে চারতলা স্থায়ী কেন্দ্রীয় কার্যালয় ভবন ক্রয় ও নির্মাণ করা হয়। এই ভবনের ৩য় ও ৪র্থ তলায় দূরবর্তী গ্রামীণ মেধাবী ও অসচ্ছল শিক্ষার্থীদের জন্য ছাত্রাবাসের আবাসিক ব্যবস্থা (৩২ জন ছাত্র ও ২০ জন ছাত্রীর আবাসন সুবিধা, ২০১৮ সাল থেকে ছাত্রীদের পৃথক শাখা চালু হয়েছে) এবং সমাজের সদস্যদের জন্য অতিথি কক্ষের (Guest Room) সুবিধাও রয়েছে।'
-                : 'In 1956, through the contributions of philanthropic and distinguished community well-wishers, the Samity acquired and constructed its permanent four-storeyed Central Office at 52B Indian Mirror Street, Kolkata – 700013. On its 3rd and 4th floors, a dedicated hostel accommodation facility is maintained for 32 boys & 20 girls pursuing higher education in Kolkata (with a separate female wing opened in 2018), alongside a Guest Room facility for community members.'}
+                ? '১৯৫৬ সালে সমিতির নেতৃবৃন্দ ও সমাজের দানশীল ও প্রখ্যাত ব্যক্তিবর্গের সহায়তায় কলকাতার ৫২বি ইন্ডিয়ান মিরর স্ট্রিটে আমাদের কেন্দ্রীয় কার্যালয় প্রাথমিকভাবে একতলা ভবন হিসেবে প্রতিষ্ঠিত হয়। সময়ের সাথে সাথে এটি ক্রমশ সম্প্রসারিত ও উন্নত হয়ে চারতলা ভবনে পরিণত হয়, যার উপরের তলাগুলিতে দূরবর্তী গ্রামীণ মেধাবী ও অসচ্ছল শিক্ষার্থীদের জন্য ছাত্রাবাসের আবাসন ব্যবস্থা রয়েছে (৩২ জন ছাত্র ও ২০ জন ছাত্রীর আবাসন সুবিধা; ২০১৮ সালে ছাত্রীদের জন্য পৃথক শাখা চালু করা হয়) এবং সমাজের সদস্যদের জন্য অতিথি কক্ষের (Guest Room) সুবিধাও রয়েছে।'
+                : 'In 1956, through the contributions of philanthropic and distinguished community well-wishers, our Central Office was initially established as a single-storey building at 52B Indian Mirror Street, Kolkata – 700013. Over the years, it was gradually expanded and developed into a four-storey building, providing hostel accommodation on its upper floors for 32 boys and 20 girls pursuing higher education in Kolkata (with a dedicated female wing introduced in 2018), alongside a Guest Room facility for community members.'}
             </p>
             <p>
               {isBengali
@@ -292,6 +292,7 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate }) => {
             const isNamitaSaha = member.id === 'adv-namita-saha' || member.name.includes('Namita') || member.imageUrl.includes('Namita');
             const isSnehasishBiswas = member.id === 'exec-asst-sec-2';
             const isPijusSaha = member.id === 'cm-pijus-saha';
+            const isHasiSaha = member.id === 'vp-hasi-saha';
             const isDefaultAvatar = member.imageUrl === DEFAULT_MEMBER_AVATAR;
 
             return (
@@ -308,6 +309,8 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate }) => {
                       className={
                         isNamitaSaha || isSnehasishBiswas
                           ? "w-full h-full object-contain object-top origin-top scale-[1.25] drop-shadow-xl opacity-95 transition-transform duration-300 group-hover:scale-[1.28]"
+                          : isHasiSaha
+                          ? "w-full h-full object-contain object-top origin-top scale-[1.2] drop-shadow-xl opacity-95 transition-transform duration-300 group-hover:scale-[1.23]"
                           : isPijusSaha
                           ? "w-full h-full object-contain object-center drop-shadow-xl opacity-95 transition-transform duration-300 group-hover:scale-105"
                           : isDefaultAvatar
@@ -430,7 +433,7 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate }) => {
                     {isBengali ? 'প্রধান উপদেষ্টা' : 'CHIEF ADVISOR'}
                   </span>
                   <h4 className="text-lg font-serif-heading font-bold text-blue-950">
-                    {isBengali ? 'কৃষ্ণ কান্ত সাহা' : 'KRISHNA KANTA SAHA'} <span className="text-xs font-bold text-orange-600">{isBengali ? '(কেষ্ট দা)' : '(KESTO DA)'}</span>
+                    {isBengali ? 'কৃষ্ণ কান্ত সাহা' : 'KRISHNA KANTA SAHA'}
                   </h4>
                   <p className="text-xs text-slate-600 font-medium">
                     {isBengali ? 'কৃষ্ণ কান্ত সাহা (কেষ্ট দা) — প্রধান উপদেষ্টা' : 'Veteran Community Patron & Elder Guide'}
@@ -474,9 +477,6 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate }) => {
                       <div>
                         <div className="font-bold text-blue-950 text-sm">
                           {isBengali ? vp.bengaliName : vp.name}
-                        </div>
-                        <div className="text-[11px] text-slate-500">
-                          {isBengali ? (vp.bengaliRegion || vp.region) : vp.region}
                         </div>
                       </div>
                     </div>

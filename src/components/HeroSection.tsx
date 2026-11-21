@@ -108,7 +108,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
                 </div>
                 <div>
                   <h4 className="text-sm font-bold text-[#2D6A4F]">
-                    {isBengali ? '৪ তলা কেন্দ্রীয় কার্যালয় (১৯৫৬)' : '4-Storeyed Central Office'}
+                    {isBengali ? '৪ তলা কেন্দ্রীয় কার্যালয় (স্থাপিত ১৯৫৬)' : '4-Storey Central Office (Est. 1956)'}
                   </h4>
                   <p className="text-xs text-[#6C4A31]">
                     {isBengali 

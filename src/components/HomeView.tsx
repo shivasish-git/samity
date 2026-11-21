@@ -69,7 +69,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate }) => {
                 </div>
                 <div className="flex items-center gap-2">
                   <CheckCircle2 className="w-4 h-4 text-orange-400 shrink-0" />
-                  <span>{isBengali ? '৫২বি ইন্ডিয়ান মিরর স্ট্রিটে চারতলা কেন্দ্রীয় কার্যালয় (১৯৫৬)' : '4-Storey Central Office at 52B Indian Mirror St'}</span>
+                  <span>{isBengali ? '৫২বি ইন্ডিয়ান মিরর স্ট্রিটে ৪ তলা কেন্দ্রীয় কার্যালয় (স্থাপিত ১৯৫৬)' : '4-Storey Central Office at 52B Indian Mirror St (Est. 1956)'}</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <CheckCircle2 className="w-4 h-4 text-orange-400 shrink-0" />
@@ -147,8 +147,8 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate }) => {
               </h2>
               <p className="text-slate-700 leading-relaxed text-base">
                 {isBengali 
-                  ? 'বঙ্গীয় সাহা সমিতি (শুঁড়ি সমাজ) ১৯৩৪ সালে কলকাতার ৭৭ মানিকতলা স্ট্রিটের (সিমলা) মা জগৎ জননী মন্দিরে সমাজের বিশিষ্ট ব্যক্তিবর্গের উদ্যোগে প্রতিষ্ঠিত হয় এবং ১৯৩৬-৩৭ সালে বিধিবদ্ধভাবে নিবন্ধিত হয় (পূর্বতন নিবন্ধন নং ০৪৫২২; নতুন রেজিস্ট্রেশন নং SO969057)। ১৯৫০ সালে বাবাসাহেব ড. বি. আর. আম্বেদকর ভারতের সংবিধানে শুঁড়ি সম্প্রদায়কে তপশিলি জাতি হিসেবে অন্তর্ভুক্ত করেন। ১৯৫৬ সালে ৫২বি ইন্ডিয়ান মিরর স্ট্রিটে নিজস্ব জমিতে ৪ তলা কেন্দ্রীয় কার্যালয় নির্মিত হয়, যেখানে বর্তমানে ৩২ জন ছাত্র ও ২০ জন ছাত্রীর জন্য ছাত্রাবাসের আবাসিক ব্যবস্থা (হোস্টেল সুবিধা) রয়েছে (২০১৮ সালে ছাত্রীদের পৃথক শাখা চালু হয়) এবং সমাজের সদস্যদের জন্য অতিথি কক্ষের (Guest Room) সুবিধাও রয়েছে।'
-                  : 'Bangiya Saha Samity (Sunri Samaj) was established in 1934 at Maa Jagat Janani Temple, 77 Maniktala Street, Kolkata (Simla) by distinguished community leaders, and formally incorporated under Registration No. 04522 of 1936–37 (New Registration No. SO969057). In 1950, Babasaheb Dr. B. R. Ambedkar enshrined the Sunri community in the Constitution of India as a Scheduled Caste. In 1956, our four-storeyed Central Office was purchased and erected at 52B Indian Mirror Street, featuring a hostel accommodation facility for 32 boys & 20 girls (with a dedicated female wing introduced in 2018) alongside a Guest Room facility for community members.'}
+                  ? 'বঙ্গীয় সাহা সমিতি (শুঁড়ি সমাজ) ১৯৩৪ সালে কলকাতার ৭৭ মানিকতলা স্ট্রিটের (সিমলা) মা জগৎ জননী মন্দিরে সমাজের বিশিষ্ট ব্যক্তিবর্গের উদ্যোগে প্রতিষ্ঠিত হয় এবং ১৯৩৬-৩৭ সালে বিধিবদ্ধভাবে নিবন্ধিত হয় (পূর্বতন নিবন্ধন নং ০৪৫২২; নতুন রেজিস্ট্রেশন নং SO969057)। ১৯৫০ সালে ড. বি. আর. আম্বেদকর ভারতের সংবিধানে শুঁড়ি সম্প্রদায়কে তপশিলি জাতি হিসেবে অন্তর্ভুক্ত করেন। ১৯৫৬ সালে ৫২বি ইন্ডিয়ান মিরর স্ট্রিটে আমাদের কেন্দ্রীয় কার্যালয় প্রাথমিকভাবে একতলা ভবন হিসেবে প্রতিষ্ঠিত হয়। সময়ের সাথে সাথে এটি ক্রমশ সম্প্রসারিত ও উন্নত হয়ে চারতলা ভবনে পরিণত হয়, যেখানে ৩২ জন ছাত্র ও ২০ জন ছাত্রীর জন্য ছাত্রাবাসের আবাসন ব্যবস্থা রয়েছে। ২০১৮ সালে ছাত্রীদের জন্য একটি পৃথক শাখা চালু করা হয়। ভবনটিতে সমাজের সদস্যদের জন্য অতিথি কক্ষের (Guest Room) সুবিধাও রয়েছে।'
+                  : 'Bangiya Saha Samity (Sunri Samaj) was established in 1934 at Maa Jagat Janani Temple, 77 Maniktala Street, Kolkata (Simla) by distinguished community leaders, and formally incorporated under Registration No. 04522 of 1936–37 (New Registration No. SO969057). In 1950, Dr. B. R. Ambedkar enshrined the Sunri community in the Constitution of India as a Scheduled Caste. In 1956, our Central Office was initially established as a single-storey building at 52B Indian Mirror Street. Over the years, it was gradually expanded and developed into a four-storey building, providing hostel accommodation for 32 boys and 20 girls. A dedicated female wing was introduced in 2018. The building also houses a Guest Room facility for community members.'}
               </p>
               <div className="flex flex-wrap gap-4 pt-2">
                 <a
