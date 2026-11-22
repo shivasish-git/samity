@@ -21,6 +21,8 @@ interface DocumentLightboxProps {
 const MIN_ZOOM = 1;
 const MAX_ZOOM = 3;
 const ZOOM_STEP = 0.25;
+const toBnDigits = (v: string | number) =>
+  String(v).replace(/\d/g, (d) => ['০', '১', '২', '৩', '৪', '৫', '৬', '৭', '৮', '৯'][Number(d)]);
 
 export const DocumentLightbox: React.FC<DocumentLightboxProps> = ({
   document: doc,
@@ -105,38 +107,50 @@ export const DocumentLightbox: React.FC<DocumentLightboxProps> = ({
       aria-label={isBengali ? doc.bengaliTitle : doc.title}
     >
       {/* Top Toolbar */}
-      <div className="shrink-0 border-b border-blue-900/60 bg-blue-950/95 px-4 sm:px-6 py-3">
-        <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3">
-          {/* Title & Metadata */}
-          <div className="min-w-0 flex-1 pr-2">
-            <h2 className="font-serif-heading text-sm sm:text-base font-semibold text-white truncate">
-              {isBengali ? doc.bengaliTitle : doc.title}
-            </h2>
-            <p className="text-xs text-blue-200 flex flex-wrap items-center gap-x-2 gap-y-0.5 mt-0.5">
-              <span className="tabular-nums">{isBengali ? doc.bengaliDate : doc.date}</span>
-              {hasMultiplePages && (
-                <>
-                  <span aria-hidden="true">·</span>
-                  <span className="text-orange-300 font-medium tabular-nums">
-                    {isBengali
-                      ? `পৃষ্ঠা ${pageIndex + 1} / ${doc.pages.length}`
-                      : `Page ${pageIndex + 1} of ${doc.pages.length}`}
-                  </span>
-                </>
-              )}
-              {doc.referenceNumber && (
-                <>
-                  <span className="hidden md:inline" aria-hidden="true">·</span>
-                  <span className="hidden md:inline truncate max-w-md">
-                    {isBengali ? doc.bengaliReferenceNumber || doc.referenceNumber : doc.referenceNumber}
-                  </span>
-                </>
-              )}
-            </p>
+      <div className="shrink-0 border-b border-blue-900/60 bg-blue-950/95 px-3 sm:px-6 py-2.5 sm:py-3">
+        <div className="max-w-7xl mx-auto flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 sm:gap-3">
+          {/* Row 1 (mobile): Title & Close button */}
+          <div className="flex items-start sm:items-center justify-between gap-2 min-w-0 flex-1">
+            <div className="min-w-0 flex-1">
+              <h2 className="font-serif-heading text-sm sm:text-base font-semibold text-white truncate">
+                {isBengali ? doc.bengaliTitle : doc.title}
+              </h2>
+              <p className="text-xs text-blue-200 flex flex-wrap items-center gap-x-2 gap-y-0.5 mt-0.5">
+                <span className="tabular-nums">{isBengali ? doc.bengaliDate : doc.date}</span>
+                {hasMultiplePages && (
+                  <>
+                    <span aria-hidden="true">·</span>
+                    <span className="text-orange-300 font-medium tabular-nums">
+                      {isBengali
+                        ? `পৃষ্ঠা ${toBnDigits(pageIndex + 1)} / ${toBnDigits(doc.pages.length)}`
+                        : `Page ${pageIndex + 1} of ${doc.pages.length}`}
+                    </span>
+                  </>
+                )}
+                {doc.referenceNumber && (
+                  <>
+                    <span className="hidden md:inline" aria-hidden="true">·</span>
+                    <span className="hidden md:inline truncate max-w-md">
+                      {isBengali ? doc.bengaliReferenceNumber || doc.referenceNumber : doc.referenceNumber}
+                    </span>
+                  </>
+                )}
+              </p>
+            </div>
+
+            {/* Mobile-only anchored Close button in top-right */}
+            <button
+              type="button"
+              onClick={onClose}
+              aria-label={isBengali ? 'বন্ধ করুন' : 'Close viewer'}
+              className="sm:hidden inline-flex items-center justify-center w-9 h-9 rounded-lg border border-white/20 bg-white/10 text-white hover:bg-white/20 transition-colors cursor-pointer shrink-0"
+            >
+              <X className="w-5 h-5" />
+            </button>
           </div>
 
-          {/* Controls */}
-          <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
+          {/* Row 2 (mobile) / Right Controls (desktop) */}
+          <div className="flex items-center justify-between sm:justify-end gap-1.5 sm:gap-2 shrink-0">
             <div className="inline-flex items-center rounded-lg border border-white/15 bg-white/5 p-0.5">
               <button
                 type="button"
@@ -144,12 +158,12 @@ export const DocumentLightbox: React.FC<DocumentLightboxProps> = ({
                 disabled={zoom <= MIN_ZOOM}
                 title={isBengali ? 'ছোট করুন' : 'Zoom out'}
                 aria-label={isBengali ? 'ছোট করুন' : 'Zoom out'}
-                className="inline-flex items-center justify-center w-9 h-9 rounded-md text-white hover:bg-white/10 disabled:opacity-35 disabled:cursor-not-allowed transition-colors cursor-pointer"
+                className="inline-flex items-center justify-center w-8 h-8 sm:w-9 sm:h-9 rounded-md text-white hover:bg-white/10 disabled:opacity-35 disabled:cursor-not-allowed transition-colors cursor-pointer"
               >
                 <ZoomOut className="w-4 h-4" />
               </button>
-              <span className="px-2 text-xs font-medium tabular-nums text-blue-100 min-w-[48px] text-center select-none">
-                {Math.round(zoom * 100)}%
+              <span className="px-1.5 sm:px-2 text-xs font-medium tabular-nums text-blue-100 min-w-[44px] sm:min-w-[48px] text-center select-none">
+                {isBengali ? `${toBnDigits(Math.round(zoom * 100))}%` : `${Math.round(zoom * 100)}%`}
               </span>
               <button
                 type="button"
@@ -157,53 +171,56 @@ export const DocumentLightbox: React.FC<DocumentLightboxProps> = ({
                 disabled={zoom >= MAX_ZOOM}
                 title={isBengali ? 'বড় করুন' : 'Zoom in'}
                 aria-label={isBengali ? 'বড় করুন' : 'Zoom in'}
-                className="inline-flex items-center justify-center w-9 h-9 rounded-md text-white hover:bg-white/10 disabled:opacity-35 disabled:cursor-not-allowed transition-colors cursor-pointer"
+                className="inline-flex items-center justify-center w-8 h-8 sm:w-9 sm:h-9 rounded-md text-white hover:bg-white/10 disabled:opacity-35 disabled:cursor-not-allowed transition-colors cursor-pointer"
               >
                 <ZoomIn className="w-4 h-4" />
               </button>
             </div>
 
-            <button
-              type="button"
-              onClick={rotateClockwise}
-              title={isBengali ? 'ঘোরান' : 'Rotate 90°'}
-              aria-label={isBengali ? 'ঘোরান' : 'Rotate 90 degrees'}
-              className="hidden sm:inline-flex items-center justify-center w-10 h-10 rounded-lg border border-white/15 bg-white/5 text-white hover:bg-white/10 transition-colors cursor-pointer"
-            >
-              <RotateCw className="w-4 h-4" />
-            </button>
-
-            {(zoom !== 1 || rotation !== 0) && (
+            <div className="flex items-center gap-1.5 sm:gap-2">
               <button
                 type="button"
-                onClick={resetView}
-                title={isBengali ? 'রিসেট' : 'Reset view'}
-                aria-label={isBengali ? 'রিসেট' : 'Reset zoom and rotation'}
-                className="inline-flex items-center justify-center w-10 h-10 rounded-lg border border-white/15 bg-white/5 text-white hover:bg-white/10 transition-colors cursor-pointer"
+                onClick={rotateClockwise}
+                title={isBengali ? 'ঘোরান' : 'Rotate 90°'}
+                aria-label={isBengali ? 'ঘোরান' : 'Rotate 90 degrees'}
+                className="inline-flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 rounded-lg border border-white/15 bg-white/5 text-white hover:bg-white/10 transition-colors cursor-pointer"
               >
-                <RotateCcw className="w-4 h-4" />
+                <RotateCw className="w-4 h-4" />
               </button>
-            )}
 
-            <a
-              href={currentPage.src}
-              download={currentPage.downloadName}
-              className="inline-flex items-center gap-1.5 px-3 sm:px-4 h-10 rounded-lg bg-orange-500 text-white hover:bg-orange-600 text-xs font-semibold transition-colors whitespace-nowrap shrink-0"
-            >
-              <Download className="w-4 h-4 shrink-0" />
-              <span className="hidden sm:inline">
-                {isBengali ? 'মূল কপি ডাউনলোড' : 'Download Original'}
-              </span>
-            </a>
+              {(zoom !== 1 || rotation !== 0) && (
+                <button
+                  type="button"
+                  onClick={resetView}
+                  title={isBengali ? 'রিসেট' : 'Reset view'}
+                  aria-label={isBengali ? 'রিসেট' : 'Reset zoom and rotation'}
+                  className="inline-flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 rounded-lg border border-white/15 bg-white/5 text-white hover:bg-white/10 transition-colors cursor-pointer"
+                >
+                  <RotateCcw className="w-4 h-4" />
+                </button>
+              )}
 
-            <button
-              type="button"
-              onClick={onClose}
-              aria-label={isBengali ? 'বন্ধ করুন' : 'Close viewer'}
-              className="inline-flex items-center justify-center w-10 h-10 rounded-lg border border-white/20 bg-white/10 text-white hover:bg-white/20 transition-colors cursor-pointer shrink-0"
-            >
-              <X className="w-5 h-5" />
-            </button>
+              <a
+                href={currentPage.src}
+                download={currentPage.downloadName}
+                className="inline-flex items-center gap-1.5 px-3 sm:px-4 h-9 sm:h-10 rounded-lg bg-orange-500 text-white hover:bg-orange-600 text-xs font-semibold transition-colors whitespace-nowrap shrink-0"
+              >
+                <Download className="w-4 h-4 shrink-0" />
+                <span className="hidden sm:inline">
+                  {isBengali ? 'মূল কপি ডাউনলোড' : 'Download Original'}
+                </span>
+              </a>
+
+              {/* Desktop Close button */}
+              <button
+                type="button"
+                onClick={onClose}
+                aria-label={isBengali ? 'বন্ধ করুন' : 'Close viewer'}
+                className="hidden sm:inline-flex items-center justify-center w-10 h-10 rounded-lg border border-white/20 bg-white/10 text-white hover:bg-white/20 transition-colors cursor-pointer shrink-0"
+              >
+                <X className="w-5 h-5" />
+              </button>
+            </div>
           </div>
         </div>
       </div>
@@ -221,7 +238,7 @@ export const DocumentLightbox: React.FC<DocumentLightboxProps> = ({
               type="button"
               onClick={goPrevPage}
               aria-label={isBengali ? 'পূর্ববর্তী পৃষ্ঠা' : 'Previous page'}
-              className="fixed left-3 sm:left-6 top-1/2 -translate-y-1/2 z-10 inline-flex items-center justify-center w-11 h-11 rounded-full bg-blue-950/90 border border-orange-400/60 text-white hover:bg-blue-900 shadow-lg transition-colors cursor-pointer"
+              className="fixed left-2 sm:left-6 top-1/2 -translate-y-1/2 z-10 inline-flex items-center justify-center w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-blue-950/80 border border-orange-400/60 text-white hover:bg-blue-900 shadow-lg transition-colors cursor-pointer"
             >
               <ChevronLeft className="w-5 h-5" />
             </button>
@@ -229,7 +246,7 @@ export const DocumentLightbox: React.FC<DocumentLightboxProps> = ({
               type="button"
               onClick={goNextPage}
               aria-label={isBengali ? 'পরবর্তী পৃষ্ঠা' : 'Next page'}
-              className="fixed right-3 sm:right-6 top-1/2 -translate-y-1/2 z-10 inline-flex items-center justify-center w-11 h-11 rounded-full bg-blue-950/90 border border-orange-400/60 text-white hover:bg-blue-900 shadow-lg transition-colors cursor-pointer"
+              className="fixed right-2 sm:right-6 top-1/2 -translate-y-1/2 z-10 inline-flex items-center justify-center w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-blue-950/80 border border-orange-400/60 text-white hover:bg-blue-900 shadow-lg transition-colors cursor-pointer"
             >
               <ChevronRight className="w-5 h-5" />
             </button>
@@ -281,7 +298,7 @@ export const DocumentLightbox: React.FC<DocumentLightboxProps> = ({
                         : 'bg-white/10 text-blue-100 hover:bg-white/20'
                     }`}
                   >
-                    {isBengali ? `পৃষ্ঠা ${idx + 1}` : `Page ${idx + 1}`}
+                    {isBengali ? `পৃষ্ঠা ${toBnDigits(idx + 1)}` : `Page ${idx + 1}`}
                   </button>
                 );
               })}

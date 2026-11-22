@@ -128,13 +128,13 @@ export const Navbar: React.FC<NavbarProps> = ({ activePage, onNavigate }) => {
     <header className="sticky z-50 w-full" style={{ top: `-${ribbonHeight}px` }}>
       {/* 1. Utility ribbon — scrolls away */}
       <div ref={ribbonRef} className="bg-blue-950 text-blue-200 border-b-2 border-orange-500">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 lg:h-9 flex flex-col lg:flex-row lg:items-center lg:justify-between lg:gap-4 text-[11px] sm:text-xs">
+        <div className="max-w-7xl mx-auto px-3 min-[380px]:px-4 sm:px-6 lg:px-8 lg:h-9 flex flex-col lg:flex-row lg:items-center lg:justify-between lg:gap-4 text-[11px] sm:text-xs">
           {/* Line 1 (mobile/tablet: full width) */}
-          <p className="w-full lg:w-auto flex flex-wrap lg:flex-nowrap items-center gap-x-3 min-[400px]:gap-x-2 gap-y-0.5 py-1.5 lg:py-0 border-b border-white/10 lg:border-0 leading-snug tracking-wide">
+          <p className="w-full lg:w-auto flex flex-wrap lg:flex-nowrap items-center gap-x-2 gap-y-0.5 py-1.5 lg:py-0 border-b border-white/10 lg:border-0 leading-snug tracking-wide">
             <span className="whitespace-nowrap">
               {isBengali ? 'পূর্বতন রেজিস্ট্রেশন নং ০৪৫২২' : 'Legacy Registration No. 04522'}
             </span>
-            <span className="hidden min-[400px]:inline text-blue-200/40" aria-hidden="true">|</span>
+            <span className="hidden min-[440px]:inline text-blue-200/40" aria-hidden="true">|</span>
             <span className="whitespace-nowrap">
               {isBengali ? 'নতুন রেজিস্ট্রেশন নং SO969057' : 'New Registration No. SO969057'}
             </span>
@@ -142,7 +142,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activePage, onNavigate }) => {
 
           {/* Line 2 (mobile/tablet): phone numbers. On lg+ the language capsule sits here too. */}
           <div className="flex items-center gap-4 sm:gap-5 w-full lg:w-auto justify-start lg:justify-end py-1.5 lg:py-0 shrink-0">
-            <div className="flex items-center gap-2 min-w-0">
+            <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 min-w-0">
               <Phone className="w-3.5 h-3.5 text-orange-500 shrink-0" aria-hidden="true" />
               <a href={PHONE_LANDLINE.href} className="hover:text-white transition-colors whitespace-nowrap">
                 {isBengali ? PHONE_LANDLINE.displayBn : PHONE_LANDLINE.display}
@@ -162,7 +162,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activePage, onNavigate }) => {
           scrolled || menuOpen ? 'shadow-[0_2px_12px_rgba(15,23,42,0.08)]' : ''
         } border-b border-slate-200`}
       >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 min-h-[68px] py-2 sm:py-0 sm:h-[76px] flex items-center justify-between gap-2 min-[380px]:gap-4">
+        <div className="max-w-7xl mx-auto px-3 min-[380px]:px-4 sm:px-6 lg:px-8 min-h-[68px] py-2 sm:py-0 sm:h-[76px] flex items-center justify-between gap-2 min-[380px]:gap-4">
           {/* Emblem + name */}
           <a
             href={PAGE_ROUTES.home}
@@ -170,15 +170,15 @@ export const Navbar: React.FC<NavbarProps> = ({ activePage, onNavigate }) => {
             className="flex items-center gap-2 min-[380px]:gap-3 min-w-0 rounded-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-900"
             aria-label={isBengali ? 'বঙ্গীয় সাহা সমিতি — প্রথম পাতা' : 'Bangiya Saha Samity — Home'}
           >
-            <TreeLogo className="w-10 h-10 min-[380px]:w-11 min-[380px]:h-11 sm:w-13 sm:h-13 rounded-full" />
+            <TreeLogo className="w-9 h-9 min-[380px]:w-11 min-[380px]:h-11 sm:w-13 sm:h-13 rounded-full" />
             <div className="min-w-0 border-l border-slate-200 pl-2 min-[380px]:pl-3">
-              <div className="font-serif-heading font-bold text-blue-950 leading-tight text-[14px] min-[350px]:text-[15px] min-[380px]:text-base sm:text-xl text-balance sm:whitespace-nowrap">
+              <div className="font-serif-heading font-bold text-blue-950 leading-tight text-[13.5px] min-[350px]:text-[15px] min-[380px]:text-base sm:text-xl text-balance sm:whitespace-nowrap">
                 {isBengali ? 'বঙ্গীয় সাহা সমিতি' : 'Bangiya Saha Samity'}
               </div>
-              <div className="flex flex-wrap items-center gap-x-1.5 text-[11px] sm:text-xs text-slate-500 leading-snug mt-0.5">
+              <div className="flex flex-wrap items-center gap-x-1.5 text-[10.5px] min-[380px]:text-[11px] sm:text-xs text-slate-500 leading-snug mt-0.5">
                 <span className="min-[360px]:whitespace-nowrap">{isBengali ? 'পশ্চিমবঙ্গ, শুঁড়ি সমাজ' : 'West Bengal, Sunri Samaj'}</span>
+                <span className="hidden min-[460px]:inline text-orange-500" aria-hidden="true">•</span>
                 <span className="whitespace-nowrap">
-                  <span className="text-orange-500 mr-1.5" aria-hidden="true">•</span>
                   {isBengali ? 'স্থাপিত ১৯৩৬–৩৭' : 'Est. 1936–37'}
                 </span>
               </div>

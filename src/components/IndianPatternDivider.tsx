@@ -32,8 +32,8 @@ export const IndianPatternDivider: React.FC<IndianPatternDividerProps> = ({
         <div className="h-px bg-gradient-to-r from-transparent via-blue-900/20 to-blue-900/40 flex-grow"></div>
         
         {/* Repeating Bengali folk motif in Blue and Saffron */}
-        <div className="flex items-center space-x-1.5 sm:space-x-2.5 px-2 sm:px-4 text-blue-900 shrink-0">
-          <svg className="w-5 h-5 text-blue-800" viewBox="0 0 24 24" fill="currentColor">
+        <div className="flex items-center space-x-1.5 sm:space-x-2.5 px-1.5 sm:px-4 text-blue-900 shrink-0 max-w-full">
+          <svg className="w-4 h-4 sm:w-5 sm:h-5 text-blue-800 shrink-0" viewBox="0 0 24 24" fill="currentColor">
             <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" strokeWidth="1.5" />
             <circle cx="12" cy="12" r="2.5" fill="currentColor" />
             <line x1="12" y1="3" x2="12" y2="21" stroke="currentColor" strokeWidth="1" />
@@ -51,7 +51,7 @@ export const IndianPatternDivider: React.FC<IndianPatternDividerProps> = ({
             <span className="w-1.5 h-1.5 rounded-full bg-orange-500"></span>
           </div>
 
-          <div className="text-[10px] min-[360px]:text-[11px] sm:text-sm font-serif-heading tracking-wider sm:tracking-widest text-blue-900 font-bold px-2 sm:px-3 uppercase whitespace-nowrap text-center shrink-0">
+          <div className="text-[9.5px] min-[360px]:text-[11px] sm:text-sm font-serif-heading tracking-normal min-[360px]:tracking-wider sm:tracking-widest text-blue-900 font-bold px-1 min-[360px]:px-2 sm:px-3 uppercase whitespace-nowrap text-center shrink-0">
             {isBengali ? 'শিক্ষা • ঐক্য • ঐতিহ্য • ন্যায়' : 'Education • Unity • Heritage • Justice'}
           </div>
 
@@ -59,11 +59,11 @@ export const IndianPatternDivider: React.FC<IndianPatternDividerProps> = ({
             <span className="w-1.5 h-1.5 rounded-full bg-orange-500"></span>
             <span className="w-2 h-2 rotate-45 border border-blue-900 bg-white"></span>
             <span className="w-2.5 h-2.5 rotate-45 bg-orange-500"></span>
-            <span className="w-2.5 h-2.5 rotate-45 border border-blue-900 bg-white"></span>
+            <span className="w-2 h-2 rotate-45 border border-blue-900 bg-white"></span>
             <span className="w-1.5 h-1.5 rounded-full bg-orange-500"></span>
           </div>
 
-          <svg className="w-5 h-5 text-orange-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
+          <svg className="w-4 h-4 sm:w-5 sm:h-5 text-orange-500 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
             <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" />
           </svg>
         </div>

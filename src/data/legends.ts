@@ -106,7 +106,7 @@ export const LEGENDS: Legend[] = [
     id: 'banku-bihari-mondal',
     name: { en: 'Banku Bihari Mondal', bn: 'বঙ্কুবিহারী মণ্ডল' }, // TODO: confirm Bengali spelling
     years: EMPTY_TEXT, // TODO: birth and death years
-    role: { en: 'Legislator and community builder', bn: 'বিধায়ক ও সমাজ-গঠক' },
+    role: { en: 'Legislator and community builder', bn: 'বিধায়ক ও সমাজ সংগঠক' },
     bio: {
       en: [
         'Banku Bihari Mondal was a Scheduled Caste member of the Bengal Legislative Assembly during the crucial years around India’s independence and partition, when Bengal’s political and demographic boundaries were being redrawn. In the Assembly he gave a political voice to the Scheduled Castes of Bengal.',
@@ -126,7 +126,7 @@ export const LEGENDS: Legend[] = [
       bn: [
         'স্বাধীনতা ও দেশভাগের সময়ে বঙ্গীয় বিধানসভার সদস্য হিসেবে তপশিলি জাতির স্বার্থের প্রতিনিধিত্ব।',
         'কলকাতার ৫২বি ইন্ডিয়ান মিরর স্ট্রিটে বঙ্গীয় সাহা সমিতি ভবন প্রতিষ্ঠায় অগ্রণী ভূমিকা (জানুয়ারি ১৯৫১), যা স্মারক ফলকে লিপিবদ্ধ।',
-        'উচ্চশিক্ষার পথে প্রজন্মের পর প্রজন্ম শুঁড়ি ছাত্রছাত্রীদের সহায় ছাত্রাবাসের অন্যতম প্রতিষ্ঠাতা।',
+        'উচ্চশিক্ষার পথে প্রজন্মের পর প্রজন্ম ধরে শুঁড়ি ছাত্রছাত্রীদের সহায় এই ছাত্রাবাসের অন্যতম প্রতিষ্ঠাতা।',
       ],
     },
     photo: '/legends/banku-bihari-mondal.webp',

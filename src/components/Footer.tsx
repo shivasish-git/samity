@@ -55,10 +55,10 @@ export const Footer: React.FC<FooterProps> = ({
       <div className="bg-slate-950/95 border-b border-slate-800/80 py-4 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto flex flex-col lg:flex-row items-center justify-between gap-3.5 lg:gap-8">
           {/* Left: Official Accreditation & Registration */}
-          <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-amber-500/10 border border-amber-400/25 text-xs font-medium text-amber-200/95 shrink-0 shadow-2xs">
-            <Scale className="w-3.5 h-3.5 text-amber-400 shrink-0" />
-            <span className="tracking-wide">
-              {isBengali ? 'স্থাপিত ১৯৩৪ • পূর্বতন রেজিঃ নং ০৪৫২২ (১৯৩৬-৩৭) • নতুন রেজিঃ নং SO969057' : 'Est. 1934 • Legacy Regd. No. 04522 (1936-37) • New Regd. No. SO969057'}
+          <div className="inline-flex items-start sm:items-center justify-center gap-2 px-3.5 py-2 sm:py-1.5 rounded-2xl sm:rounded-full bg-amber-500/10 border border-amber-400/25 text-xs font-medium text-amber-200/95 max-w-full lg:shrink-0 shadow-2xs text-center sm:text-left">
+            <Scale className="w-3.5 h-3.5 text-amber-400 shrink-0 mt-0.5 sm:mt-0" />
+            <span className="tracking-wide leading-snug">
+              {isBengali ? 'স্থাপিত ১৯৩৪ • পূর্বতন রেজি. নং ০৪৫২২ (১৯৩৬-৩৭) • নতুন রেজি. নং SO969057' : 'Est. 1934 • Legacy Regd. No. 04522 (1936-37) • New Regd. No. SO969057'}
             </span>
           </div>
 
@@ -192,26 +192,28 @@ export const Footer: React.FC<FooterProps> = ({
 
             <div className="space-y-3 text-xs text-slate-300">
               {/* Central Office */}
-              <div className="p-3 bg-slate-800/60 rounded-xl border border-slate-700 space-y-1">
-                <div className="font-bold text-white flex items-center gap-1.5">
-                  <Building2 className="w-3.5 h-3.5 text-orange-400" />
-                  <span>{isBengali ? 'কেন্দ্রীয় কার্যালয়, ছাত্রাবাস (৩২ ছাত্র ও ২০ ছাত্রী) ও অতিথি কক্ষ' : 'Central Office, Hostel (32 Boys & 20 Girls) & Guest Room'}</span>
+              <div className="p-3.5 bg-slate-800/60 rounded-xl border border-slate-700 space-y-1.5">
+                <div className="font-bold text-white flex items-start gap-2">
+                  <Building2 className="w-3.5 h-3.5 text-orange-400 shrink-0 mt-0.5" />
+                  <span className="leading-snug">{isBengali ? 'কেন্দ্রীয় কার্যালয়, ছাত্রাবাস (৩২ ছাত্র ও ২০ ছাত্রী) ও অতিথি কক্ষ' : 'Central Office, Hostel (32 Boys & 20 Girls) & Guest Room'}</span>
                 </div>
-                <p className="text-[11px] text-slate-300">{isBengali ? (NGO_DETAILS.bengaliHeadOffice?.address || '৫২বি, ইন্ডিয়ান মিরর স্ট্রিট, কলকাতা – ৭০০০১৩ (তালতলা)') : NGO_DETAILS.headOffice.address}</p>
-                <p className="text-[11px] text-slate-400">{isBengali ? (NGO_DETAILS.bengaliHeadOffice?.landmark || 'জি. ডি. হাসপাতালের বিপরীতে — অতিথি কক্ষের (Guest Room) সুবিধা উপলব্ধ') : NGO_DETAILS.headOffice.landmark}</p>
-                <div className="text-[11px] text-orange-300 pt-0.5">
-                  📞 {isBengali ? (NGO_DETAILS.bengaliHeadOffice?.phone || '০৩৩-২২২৭১৫৯৯ / ৯৪৩৩০৪১৫৯৭') : NGO_DETAILS.headOffice.phone} | ✉️ {NGO_DETAILS.headOffice.email}
+                <p className="text-[11px] text-slate-300 leading-relaxed">{isBengali ? (NGO_DETAILS.bengaliHeadOffice?.address || '৫২বি, ইন্ডিয়ান মিরর স্ট্রিট, কলকাতা – ৭০০০১৩ (তালতলা)') : NGO_DETAILS.headOffice.address}</p>
+                <p className="text-[11px] text-slate-400 leading-relaxed">{isBengali ? (NGO_DETAILS.bengaliHeadOffice?.landmark || 'জি. ডি. হাসপাতালের বিপরীতে — অতিথি কক্ষের (Guest Room) সুবিধা উপলব্ধ') : NGO_DETAILS.headOffice.landmark}</p>
+                <div className="text-[11px] text-orange-300 pt-0.5 flex flex-wrap items-center gap-x-2 gap-y-1">
+                  <span>📞 {isBengali ? (NGO_DETAILS.bengaliHeadOffice?.phone || '০৩৩-২২২৭১৫৯৯ / ৯৪৩৩০৪১৫৯৭') : NGO_DETAILS.headOffice.phone}</span>
+                  <span className="hidden sm:inline text-slate-600" aria-hidden="true">|</span>
+                  <span className="break-all sm:break-normal">✉️ {NGO_DETAILS.headOffice.email}</span>
                 </div>
               </div>
 
               {/* Foundational Temple */}
-              <div className="p-3 bg-slate-800/60 rounded-xl border border-slate-700 space-y-1">
-                <div className="font-bold text-white flex items-center gap-1.5">
-                  <MapPin className="w-3.5 h-3.5 text-blue-400" />
-                  <span>{isBengali ? 'ঐতিহাসিক জন্মস্থান (প্রতিষ্ঠা ১৯৩৪)' : 'Foundational Birthplace (1934)'}</span>
+              <div className="p-3.5 bg-slate-800/60 rounded-xl border border-slate-700 space-y-1.5">
+                <div className="font-bold text-white flex items-start gap-2">
+                  <MapPin className="w-3.5 h-3.5 text-blue-400 shrink-0 mt-0.5" />
+                  <span className="leading-snug">{isBengali ? 'ঐতিহাসিক জন্মস্থান (প্রতিষ্ঠা ১৯৩৪)' : 'Foundational Birthplace (1934)'}</span>
                 </div>
-                <p className="text-[11px] text-slate-300">{isBengali ? (NGO_DETAILS.bengaliRegisteredSite?.templeName || 'মা জগৎ জননী মন্দির') : NGO_DETAILS.registeredSite.templeName}, {isBengali ? (NGO_DETAILS.bengaliRegisteredSite?.address || '৭৭ মানিকতলা স্ট্রিট, সিমলা, কলকাতা') : NGO_DETAILS.registeredSite.address}</p>
-                <p className="text-[11px] text-slate-400">{isBengali ? (NGO_DETAILS.bengaliRegisteredSite?.historicalSignificance || '১৯৩৪ সালে স্থাপিত ঐতিহাসিক জন্মস্থান ও তীর্থ') : NGO_DETAILS.registeredSite.historicalSignificance}</p>
+                <p className="text-[11px] text-slate-300 leading-relaxed">{isBengali ? (NGO_DETAILS.bengaliRegisteredSite?.templeName || 'মা জগৎ জননী মন্দির') : NGO_DETAILS.registeredSite.templeName}, {isBengali ? (NGO_DETAILS.bengaliRegisteredSite?.address || '৭৭ মানিকতলা স্ট্রিট, সিমলা, কলকাতা') : NGO_DETAILS.registeredSite.address}</p>
+                <p className="text-[11px] text-slate-400 leading-relaxed">{isBengali ? (NGO_DETAILS.bengaliRegisteredSite?.historicalSignificance || '১৯৩৪ সালে স্থাপিত ঐতিহাসিক জন্মস্থান ও তীর্থ') : NGO_DETAILS.registeredSite.historicalSignificance}</p>
               </div>
 
               {/* Newsletter subscription */}
@@ -227,11 +229,11 @@ export const Footer: React.FC<FooterProps> = ({
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
                       placeholder={isBengali ? 'আপনার ইমেল ঠিকানা লিখুন' : 'Enter email address'}
-                      className="px-3 py-2 bg-slate-800 border border-slate-700 rounded-lg text-xs text-white outline-none focus:border-orange-500 flex-1"
+                      className="px-3 py-2 bg-slate-800 border border-slate-700 rounded-lg text-xs text-white outline-none focus:border-orange-500 flex-1 min-w-0"
                     />
                     <button
                       type="submit"
-                      className="px-4 py-2 bg-orange-600 hover:bg-orange-500 rounded-lg text-xs font-bold text-white transition-colors"
+                      className="px-4 py-2 bg-orange-600 hover:bg-orange-500 rounded-lg text-xs font-bold text-white transition-colors shrink-0 cursor-pointer"
                     >
                       {subscribed ? <Check className="w-4 h-4" /> : <Send className="w-4 h-4" />}
                     </button>
@@ -252,11 +254,11 @@ export const Footer: React.FC<FooterProps> = ({
           <p>
             {isBengali ? '© ১৯৩৬ – ২০২৬ বঙ্গীয় সাহা সমিতি (শুঁড়ি সমাজ)। সর্বস্বত্ব সংরক্ষিত।' : '© 1936 – 2026 Bangiya Saha Samity (Sunri Samaj). All rights reserved.'}
           </p>
-          <div className="flex flex-wrap items-center gap-4 text-[11px]">
+          <div className="flex flex-wrap items-center justify-center sm:justify-end gap-x-3 gap-y-1.5 text-[11px]">
             <span>{isBengali ? 'পশ্চিমবঙ্গ সমিতি নিবন্ধন আইন ১৯৬১' : 'West Bengal Societies Registration Act 1961'}</span>
-            <span>•</span>
+            <span className="hidden sm:inline" aria-hidden="true">•</span>
             <span>{isBengali ? 'স্থাপিত ১৯৩৪ (রেজি. ১৯৩৬-৩৭)' : 'Est. 1934 (Regd. 1936-37)'}</span>
-            <span>•</span>
+            <span className="hidden sm:inline" aria-hidden="true">•</span>
             <span>{isBengali ? 'জি. ডি. হাসপাতালের বিপরীতে, তালতলা' : 'Opp. G.D. Hospital, Taltala'}</span>
           </div>
         </div>

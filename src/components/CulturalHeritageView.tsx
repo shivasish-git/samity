@@ -30,7 +30,7 @@ export const CulturalHeritageView: React.FC<CulturalHeritageViewProps> = ({ onNa
         <div className="max-w-7xl mx-auto space-y-4">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-orange-500/20 text-orange-300 text-xs font-bold uppercase tracking-wider border border-orange-400/30">
             <Sparkles className="w-3.5 h-3.5" />
-            <span>{isBengali ? 'সাংস্কৃতিক ঐতিহ্য ও গৌরবময় ঐতিহ্য' : 'Cultural Heritage & History'}</span>
+            <span>{isBengali ? 'সাংস্কৃতিক ঐতিহ্য ও ইতিহাস' : 'Cultural Heritage & History'}</span>
           </div>
           <h1 className="text-3xl sm:text-5xl font-serif-heading font-bold text-white tracking-tight">
             {isBengali 
@@ -39,7 +39,7 @@ export const CulturalHeritageView: React.FC<CulturalHeritageViewProps> = ({ onNa
           </h1>
           <p className="text-blue-100 text-base sm:text-lg max-w-3xl leading-relaxed">
             {isBengali
-              ? 'প্রাচীন বাংলার ঐতিহ্য, লোকসংস্কৃতি, ১৯৩৫ ও ১৯৫০ সালের সাংবিধানিক স্বীকৃতি, বার্ষিক উৎসব ও সমাজের কৃতি সন্তানদের অনন্য অবদানের সমন্বিত পরিচয়।'
+              ? 'প্রাচীন বাংলার ঐতিহ্য, লোকসংস্কৃতি, ১৯৩৫ ও ১৯৫০ সালের সাংবিধানিক স্বীকৃতি, বার্ষিক উৎসব ও সমাজের কৃতী সন্তানদের অনন্য অবদানের সমন্বিত পরিচয়।'
               : 'Discover the historical roots, socio-cultural traditions, religious observances, Dr. Ambedkar’s constitutional legacy, and remarkable community triumphs.'}
           </p>
         </div>
@@ -57,7 +57,7 @@ export const CulturalHeritageView: React.FC<CulturalHeritageViewProps> = ({ onNa
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-white p-6 sm:p-8 rounded-2xl shadow-sm border border-slate-200">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-center bg-white p-5 sm:p-8 rounded-2xl shadow-sm border border-slate-200">
             <div className="lg:col-span-7 space-y-4 text-slate-700 leading-relaxed text-base">
               <p>
                 {isBengali
@@ -66,12 +66,12 @@ export const CulturalHeritageView: React.FC<CulturalHeritageViewProps> = ({ onNa
               </p>
               <p>
                 {isBengali
-                  ? '১৯৫০ সালে ভারতের সংবিধান প্রণয়নের সময় বাবাসাহেব ড. বি. আর. আম্বেদকর অত্যন্ত দূরদৃষ্টির সাথে সংবিধানে শুঁড়ি সম্প্রদায়কে তপশিলি জাতি (Scheduled Caste) হিসেবে সসম্মানে অন্তর্ভুক্ত করেন, যার ফলে শিক্ষাক্ষেত্রে আসন সংরক্ষণ, সরকারি চাকুরিতে অধিকার এবং বিধানসভায় রাজনৈতিক প্রতিনিধিত্বের সাংবিধানিক রক্ষাকবচ অর্জিত হয়।'
+                  ? '১৯৫০ সালে ভারতের সংবিধান প্রণয়নের সময় বাবাসাহেব ড. বি. আর. আম্বেদকর অত্যন্ত দূরদৃষ্টির সাথে সংবিধানে শুঁড়ি সম্প্রদায়কে তপশিলি জাতি (Scheduled Caste) হিসেবে সসম্মানে অন্তর্ভুক্ত করেন, যার ফলে শিক্ষাক্ষেত্রে আসন সংরক্ষণ, সরকারি চাকরিতে অধিকার এবং বিধানসভায় রাজনৈতিক প্রতিনিধিত্বের সাংবিধানিক রক্ষাকবচ অর্জিত হয়।'
                   : 'In 1950, Dr. Baba Saheb Ambedkar formally included the Sunri community in the Constitution of India as a Scheduled Caste. This granted inviolable statutory protections: reservation in higher education, public sector employment, and legislative seats under Articles 330 and 332.'}
               </p>
               <p>
                 {isBengali
-                  ? 'পরবর্তীতে ১৯৬৭ ও ১৯৯৬ সালে রাজ্য সরকারের অভ্যন্তরীণ নির্দেশিকায় যে বিভ্রান্তি দেখা দিয়েছিল, বঙ্গীয় সাহা সমিতির আপসহীন আইনি লড়াই ও ২০০০ সালের ৫ সেপ্টেম্বর কলকাতায় ঐতিহাসিক মহামিছিলের মধ্য দিয়ে সুপ্রিম কোর্টের নির্দেশে তা সফলভাবে নস্যাৎ করা হয়।'
+                  ? 'পরবর্তীতে ১৯৬৫ ও ১৯৯৬ সালে রাজ্য সরকারের অভ্যন্তরীণ নির্দেশিকায় যে বিভ্রান্তি দেখা দিয়েছিল, বঙ্গীয় সাহা সমিতির আপসহীন আইনি লড়াই ও ২০০০ সালের ৫ সেপ্টেম্বর কলকাতায় ঐতিহাসিক মহামিছিলের মধ্য দিয়ে সুপ্রিম কোর্টের নির্দেশে তা সফলভাবে নস্যাৎ করা হয়।'
                   : 'When administrative circulars threatened community identity in subsequent decades, the Samity mounted historic litigation, culminating in the Hon\'ble Supreme Court ruling and the historic September 5, 2000 rally in Kolkata that restored Scheduled Caste certificates to every eligible Sunri youth.'}
               </p>
             </div>
@@ -224,13 +224,13 @@ export const CulturalHeritageView: React.FC<CulturalHeritageViewProps> = ({ onNa
 
       {/* 4. COMMUNITY ACHIEVEMENTS */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="bg-white rounded-2xl p-6 sm:p-10 shadow-sm border border-slate-200 space-y-6">
+        <div className="bg-white rounded-2xl p-5 sm:p-8 lg:p-10 shadow-sm border border-slate-200 space-y-6">
           <div className="border-l-4 border-orange-500 pl-4 space-y-1">
             <span className="text-xs font-bold uppercase tracking-widest text-orange-600">
               {isBengali ? 'সাফল্য ও গৌরব' : 'Excellence'}
             </span>
             <h2 className="text-2xl sm:text-3xl font-serif-heading font-bold text-blue-900">
-              {isBengali ? 'সমাজের কৃতি অর্জন ও ছাত্রাবাসের সাফল্য' : 'Community Achievements'}
+              {isBengali ? 'সমাজের গৌরবময় অর্জন ও ছাত্রাবাসের সাফল্য' : 'Community Achievements'}
             </h2>
           </div>
 
@@ -290,7 +290,7 @@ export const CulturalHeritageView: React.FC<CulturalHeritageViewProps> = ({ onNa
                       className="w-full h-full object-cover"
                       referrerPolicy="no-referrer"
                     />
-                    <div className="absolute top-3 left-3 bg-blue-950/80 backdrop-blur-xs text-white text-xs font-semibold px-2.5 py-1 rounded">
+                    <div className="absolute top-3 left-3 bg-blue-950/80 backdrop-blur-xs text-white text-xs font-semibold px-2.5 py-1 rounded max-w-[calc(100%-1.5rem)] truncate">
                       {isBengali ? (item.bengaliEra || item.era) : item.era}
                     </div>
                   </div>
@@ -328,30 +328,30 @@ export const CulturalHeritageView: React.FC<CulturalHeritageViewProps> = ({ onNa
 
       {/* Heritage CTA */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="bg-gradient-to-r from-orange-600 to-amber-600 text-white rounded-2xl p-8 sm:p-10 shadow-lg flex flex-col sm:flex-row items-center justify-between gap-6">
+        <div className="bg-gradient-to-r from-orange-600 to-amber-600 text-white rounded-2xl p-6 sm:p-10 shadow-lg flex flex-col sm:flex-row items-center justify-between gap-6">
           <div className="space-y-2 text-center sm:text-left">
-            <h3 className="text-2xl font-serif-heading font-bold">
+            <h3 className="text-xl sm:text-2xl font-serif-heading font-bold">
               {isBengali ? 'আমাদের ঐতিহ্য সংরক্ষণে আপনার অবদান রাখুন' : 'Preserve Our Living Heritage'}
             </h3>
             <p className="text-white/90 text-sm max-w-4xl leading-relaxed">
               {isBengali ? (
                 <>
-                  ইতিবাচক সামাজিক পরিবর্তনের অংশ হোন এবং শুঁড়ি সমাজের উজ্জ্বল ভবিষ্যতের জন্য অবদান রাখুন।
-                  <span className="block">আপনার সহায়তা আমাদের ঐতিহ্য সংরক্ষণ, ভবিষ্যৎ প্রজন্মের ক্ষমতায়ন এবং আমাদের সমাজকে আরও সুদৃঢ় করতে সাহায্য করবে।</span>
+                  ইতিবাচক সামাজিক পরিবর্তনের অংশ হোন এবং শুঁড়ি সমাজের উজ্জ্বল ভবিষ্যতের জন্য অবদান রাখুন।{' '}
+                  <span className="sm:block">আপনার সহায়তা আমাদের ঐতিহ্য সংরক্ষণ, ভবিষ্যৎ প্রজন্মের ক্ষমতায়ন এবং আমাদের সমাজকে আরও সুদৃঢ় করতে সাহায্য করবে।</span>
                 </>
               ) : (
                 <>
-                  Be a part of positive social change and contribute towards a brighter future for the Sunri Samaj.
-                  <span className="block">Your support will help preserve our heritage, empower future generations, and strengthen our community</span>
+                  Be a part of positive social change and contribute towards a brighter future for the Sunri Samaj.{' '}
+                  <span className="sm:block">Your support will help preserve our heritage, empower future generations, and strengthen our community.</span>
                 </>
               )}
             </p>
           </div>
 
-          <div className="flex flex-wrap gap-3 shrink-0">
+          <div className="flex flex-wrap justify-center gap-3 w-full sm:w-auto shrink-0">
             <button
               onClick={() => onNavigate('contact')}
-              className="px-5 py-3 rounded-xl font-bold text-sm bg-white text-orange-700 hover:bg-amber-50 shadow-sm cursor-pointer"
+              className="w-full sm:w-auto px-5 py-3 rounded-xl font-bold text-sm bg-white text-orange-700 hover:bg-amber-50 shadow-sm cursor-pointer text-center"
             >
               {isBengali ? 'যোগাযোগ করুন' : 'Contact Us'}
             </button>

@@ -165,7 +165,7 @@ const LegendProfile: React.FC<{ legend: Legend; index: number; isBengali: boolea
       {/* Text */}
       <div className={`lg:col-span-8 space-y-5 ${photoRight ? 'lg:order-1' : ''}`}>
         <div className="space-y-1.5">
-          <div className="flex items-center gap-3 text-sm font-semibold">
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm font-semibold">
             <span className="text-orange-600">{isBengali ? toBnDigits(number) : number}</span>
             {t(legend.years) && (
               <>
@@ -198,7 +198,7 @@ const LegendProfile: React.FC<{ legend: Legend; index: number; isBengali: boolea
         {/* Contribution */}
         <div className="space-y-3">
           <h3 className="text-sm font-bold uppercase tracking-wider text-blue-900">
-            {isBengali ? 'শুঁড়ি সমাজ ও তপশিলি জাতির অধিকারে অবদান' : 'Contribution to the Sunri community & SC rights'}
+            {isBengali ? 'শুঁড়ি সমাজ ও তপশিলি জাতির অধিকার প্রতিষ্ঠায় অবদান' : 'Contribution to the Sunri community & SC rights'}
           </h3>
           {contributions.length > 0 ? (
             <ul className="space-y-2">
@@ -220,15 +220,15 @@ const LegendProfile: React.FC<{ legend: Legend; index: number; isBengali: boolea
 
         {/* Quote (optional) */}
         {legend.quote && t(legend.quote) && (
-          <blockquote className="relative border-l-4 border-orange-500 bg-white rounded-r-lg px-5 py-4 text-slate-800 font-serif-heading text-lg">
-            <Quote className="absolute -top-2 -left-3 w-5 h-5 text-orange-500 bg-slate-50 rounded" aria-hidden="true" />
+          <blockquote className="relative border-l-4 border-orange-500 bg-white rounded-r-lg px-4 sm:px-5 py-4 text-slate-800 font-serif-heading text-base sm:text-lg">
+            <Quote className="absolute -top-2.5 left-3 w-5 h-5 text-orange-500 bg-slate-50 rounded" aria-hidden="true" />
             {t(legend.quote)}
           </blockquote>
         )}
 
         {/* Key dates (optional) */}
         {legend.milestones && legend.milestones.length > 0 && (
-          <dl className="grid grid-cols-[auto_1fr] gap-x-4 gap-y-2 text-sm">
+          <dl className="grid grid-cols-1 sm:grid-cols-[auto_1fr] gap-x-4 gap-y-1.5 sm:gap-y-2 text-sm">
             {legend.milestones.map((m, i) => (
               <React.Fragment key={i}>
                 <dt className="font-semibold text-blue-950">{t(m.year)}</dt>

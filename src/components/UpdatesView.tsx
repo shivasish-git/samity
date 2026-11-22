@@ -128,11 +128,11 @@ export const UpdatesView: React.FC<UpdatesViewProps> = ({ onNavigate }) => {
                 : 'Explore the historical journey of Bangiya Saha Samity through original registration records, government documents, community representations, newspaper archives and social welfare initiatives.'}
             </p>
 
-            <div className="flex flex-wrap items-center gap-3 pt-2">
+            <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 pt-2">
               <button
                 type="button"
                 onClick={() => scrollToElement('section-registration')}
-                className="inline-flex items-center justify-center gap-2 px-6 py-3 min-h-[44px] rounded-lg bg-orange-500 text-white hover:bg-orange-600 text-sm font-semibold transition-colors whitespace-nowrap shrink-0 cursor-pointer shadow-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-300"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 min-h-[44px] rounded-lg bg-orange-500 text-white hover:bg-orange-600 text-sm font-semibold transition-colors whitespace-nowrap shrink-0 cursor-pointer shadow-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-300"
               >
                 <span>{isBengali ? 'নথিপত্র অন্বেষণ করুন' : 'Explore Our Documents'}</span>
                 <ArrowDown className="w-4 h-4 shrink-0" aria-hidden="true" />
@@ -141,7 +141,7 @@ export const UpdatesView: React.FC<UpdatesViewProps> = ({ onNavigate }) => {
               <button
                 type="button"
                 onClick={() => scrollToElement('archive-overview')}
-                className="inline-flex items-center justify-center gap-2 px-6 py-3 min-h-[44px] rounded-lg border border-blue-200/35 text-white hover:bg-white/10 text-sm font-medium transition-colors whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-300"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 min-h-[44px] rounded-lg border border-blue-200/35 text-white hover:bg-white/10 text-sm font-medium transition-colors whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-300"
               >
                 <BookOpen className="w-4 h-4 shrink-0" aria-hidden="true" />
                 <span>{isBengali ? 'আমাদের ইতিহাস জানুন' : 'Discover Our History'}</span>
@@ -159,7 +159,9 @@ export const UpdatesView: React.FC<UpdatesViewProps> = ({ onNavigate }) => {
                 className="group flex items-baseline gap-3 text-left py-1.5 border-b border-white/10 hover:border-orange-400/80 transition-colors cursor-pointer"
               >
                 <span className="font-serif-heading text-sm font-bold text-orange-400 tabular-nums shrink-0">
-                  {chapter.number}
+                  {isBengali
+                    ? chapter.number.replace(/\d/g, (d) => ['০', '১', '২', '৩', '৪', '৫', '৬', '৭', '৮', '৯'][Number(d)])
+                    : chapter.number}
                 </span>
                 <span className="text-sm text-blue-100 group-hover:text-white transition-colors truncate">
                   {isBengali ? chapter.bengaliTitle : chapter.title}
@@ -232,7 +234,7 @@ export const UpdatesView: React.FC<UpdatesViewProps> = ({ onNavigate }) => {
           </div>
 
           <div className="lg:col-span-7 space-y-4 text-[15px] sm:text-base text-slate-700 leading-[1.8] max-w-prose">
-            <p className="first-letter:font-serif-heading first-letter:text-5xl first-letter:font-bold first-letter:text-blue-950 first-letter:float-left first-letter:mr-3 first-letter:leading-[0.9] first-letter:mt-1">
+            <p className={!isBengali ? 'first-letter:font-serif-heading first-letter:text-5xl first-letter:font-bold first-letter:text-blue-950 first-letter:float-left first-letter:mr-3 first-letter:leading-[0.9] first-letter:mt-1' : ''}>
               {isBengali
                 ? 'বঙ্গীয় সাহা সমিতির ১৯৩৬ সাল থেকে নথিভুক্ত প্রাতিষ্ঠানিক ইতিহাস রয়েছে। দীর্ঘ কয়েক দশক ধরে সমিতি ঐতিহাসিক নিবন্ধন দলিল, সরকারি চিঠিপত্র, সামাজিক আবেদন এবং সমাজকল্যাণমূলক কর্মকাণ্ডের প্রামাণ্য নথি সযত্নে সংরক্ষণ করে এসেছে।'
                 : 'Bangiya Saha Samity has a documented institutional history dating back to 1936. Over the years, the organisation has maintained historical records, government correspondence, community-related representations and documentation of social welfare activities.'}
@@ -258,15 +260,15 @@ export const UpdatesView: React.FC<UpdatesViewProps> = ({ onNavigate }) => {
             </p>
           </div>
 
-          <ol className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-7 gap-3">
+          <ol className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-7 gap-2.5 sm:gap-3">
             {ARCHIVE_TIMELINE.map((milestone) => (
               <li key={milestone.year}>
                 <button
                   type="button"
                   onClick={() => scrollToElement(milestone.targetDocId)}
-                  className="group w-full h-full text-left bg-white border border-slate-200 hover:border-blue-900 rounded-xl p-4 transition-colors flex flex-col justify-between gap-2 cursor-pointer shadow-xs"
+                  className="group w-full h-full text-left bg-white border border-slate-200 hover:border-blue-900 rounded-xl p-3 sm:p-4 transition-colors flex flex-col justify-between gap-2 cursor-pointer shadow-xs"
                 >
-                  <span className="font-serif-heading text-lg font-bold text-blue-900 group-hover:text-orange-600 transition-colors tabular-nums">
+                  <span className="font-serif-heading text-base sm:text-lg font-bold text-blue-900 group-hover:text-orange-600 transition-colors tabular-nums">
                     {isBengali ? milestone.bengaliYear : milestone.year}
                   </span>
                   <span className="text-xs text-slate-600 leading-snug">
@@ -547,7 +549,7 @@ export const UpdatesView: React.FC<UpdatesViewProps> = ({ onNavigate }) => {
                     </div>
                   </div>
 
-                  <div className="px-5 py-3.5 border-t border-slate-100 bg-slate-50 flex items-center justify-between gap-2 text-xs font-semibold">
+                  <div className="px-5 py-3.5 border-t border-slate-100 bg-slate-50 flex flex-wrap items-center justify-between gap-2 text-xs font-semibold">
                     <button
                       type="button"
                       onClick={() => openViewer(linkedDoc, 0)}
@@ -595,11 +597,11 @@ export const UpdatesView: React.FC<UpdatesViewProps> = ({ onNavigate }) => {
               : 'Every document in this archive represents an important part of our institutional journey. Through the preservation of historical records, community representations and social contributions, Bangiya Saha Samity seeks to maintain its heritage for present and future generations.'}
           </p>
 
-          <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
+          <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center justify-center gap-3 pt-2">
             <button
               type="button"
               onClick={() => scrollToElement('section-registration')}
-              className="inline-flex items-center justify-center gap-2 px-6 py-3 min-h-[44px] rounded-lg bg-orange-500 text-white hover:bg-orange-600 text-sm font-semibold transition-colors whitespace-nowrap shrink-0 cursor-pointer shadow-sm"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 min-h-[44px] rounded-lg bg-orange-500 text-white hover:bg-orange-600 text-sm font-semibold transition-colors whitespace-nowrap shrink-0 cursor-pointer shadow-sm"
             >
               <span>{isBengali ? 'নথি সংরক্ষণাগার দেখুন' : 'Explore Our Document Archive'}</span>
             </button>
@@ -607,7 +609,7 @@ export const UpdatesView: React.FC<UpdatesViewProps> = ({ onNavigate }) => {
             <button
               type="button"
               onClick={() => onNavigate('contact')}
-              className="inline-flex items-center justify-center gap-2 px-6 py-3 min-h-[44px] rounded-lg border border-blue-200/35 text-white hover:bg-white/10 text-sm font-medium transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 min-h-[44px] rounded-lg border border-blue-200/35 text-white hover:bg-white/10 text-sm font-medium transition-colors whitespace-nowrap shrink-0 cursor-pointer"
             >
               <span>{isBengali ? 'কেন্দ্রীয় কার্যালয়ে যোগাযোগ' : 'Contact Central Office'}</span>
             </button>

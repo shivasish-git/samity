@@ -217,11 +217,11 @@ export const ARCHIVE_DOCUMENTS: ArchiveDocument[] = [
     issuingAuthority: 'Registrar of Joint Stock Companies, Calcutta',
     bengaliIssuingAuthority: 'রেজিস্ট্রার অব জয়েন্ট স্টক কোম্পানিজ, কলকাতা',
     referenceNumber: 'No. 4522 of 1936–1937 · Societies Registration Act XXI of 1860',
-    bengaliReferenceNumber: 'নং ৪৫২২ (১৯৩৬–১৯৩৭) · সোসাইটি রেজিস্ট্রেশন অ্যাক্ট XXI অব ১৮৬০',
+    bengaliReferenceNumber: 'নং ৪৫২২ (১৯৩৬–১৯৩৭) · সোসাইটি রেজিস্ট্রেশন অ্যাক্ট, ১৮৬০ (অ্যাক্ট XXI)',
     description:
       'This original ornate registration certificate records the formal incorporation of Bangiya Saha Samity under the Societies Registration Act, XXI of 1860, bearing Registration No. 4522 of 1936–1937. Executed at Calcutta on 22 December 1936 under the seal of the Registrar of Joint Stock Companies, it stands as the foundational documentary record of the Samity’s institutional origin and continuity.',
     bengaliDescription:
-      '১৮৬০ সালের সোসাইটি রেজিস্ট্রেশন অ্যাক্ট (XXI অব ১৮৬০)-এর অধীনে বঙ্গীয় সাহা সমিতির আনুষ্ঠানিক নিবন্ধনের মূল ঐতিহাসিক শংসাপত্র এটি। ১৯৩৬ সালের ২২ ডিসেম্বর কলকাতায় রেজিস্ট্রার অব জয়েন্ট স্টক কোম্পানিজ-এর স্বাক্ষর ও সিলসহ প্রদত্ত ৪৫২২ (১৯৩৬–১৯৩৭) নম্বরের এই দলিল সমিতির প্রতিষ্ঠার প্রামাণ্য ভিত্তি।',
+      '১৮৬০ সালের সোসাইটি রেজিস্ট্রেশন অ্যাক্ট (অ্যাক্ট XXI)-এর অধীনে বঙ্গীয় সাহা সমিতির আনুষ্ঠানিক নিবন্ধনের মূল ঐতিহাসিক শংসাপত্র এটি। ১৯৩৬ সালের ২২ ডিসেম্বর কলকাতায় রেজিস্ট্রার অব জয়েন্ট স্টক কোম্পানিজ-এর স্বাক্ষর ও সিলসহ প্রদত্ত ৪৫২২ (১৯৩৬–১৯৩৭) নম্বরের এই দলিল সমিতির প্রতিষ্ঠার প্রামাণ্য ভিত্তি।',
     pages: [
       {
         src: '/assets/aistudio/WhatsApp_Image_2026-11-16_at_11.36.25_PM__1__0154cab1.jpeg',
@@ -245,7 +245,7 @@ export const ARCHIVE_DOCUMENTS: ArchiveDocument[] = [
     issuingAuthority: 'Registrar of Firms, Societies & Non-Trading Corporations, West Bengal',
     bengaliIssuingAuthority: 'রেজিস্ট্রার অব ফার্মস, সোসাইটিজ অ্যান্ড নন-ট্রেডিং কর্পোরেশনস, পশ্চিমবঙ্গ',
     referenceNumber: 'Legacy No. 04522 · New Regd. No. SO969057 · West Bengal Act XXVI of 1961',
-    bengaliReferenceNumber: 'পূর্বতন নং ০৪৫২২ · নতুন নং SO969057 · পশ্চিমবঙ্গ আইন XXVI অব ১৯৬১',
+    bengaliReferenceNumber: 'পূর্বতন নং ০৪৫২২ · নতুন নং SO969057 · পশ্চিমবঙ্গ আইন, ১৯৬১ (অ্যাক্ট XXVI)',
     description:
       'Issued on West Bengal Form No. 264 under the West Bengal Societies Registration Act, 1961 (Act XXVI of 1961), this digitally authenticated record preserves the unbroken institutional link between Legacy Registration No. 04522 and New Registration No. SO969057. It records the registered address of Bangiya Saha Samity at 52B, Indian Mirror Street, Ward No. 51, Taltala, Kolkata – 700013, while preserving the original registration date of 22 December 1936.',
     bengaliDescription:
@@ -566,7 +566,7 @@ export const ARCHIVE_DOCUMENTS: ArchiveDocument[] = [
     description:
       'A highlighted newspaper clipping from Anandabazar Patrika dated 2 March 2026 reporting Bangiya Saha Samity’s observance of the 102nd martyrdom anniversary of young revolutionary Gopinath Saha at its 52B, Indian Mirror Street office. Attended by family members of Gopinath Saha and relatives of contemporary revolutionaries, the report quotes Samity Secretary Subir Saha emphasizing the shared responsibility of passing the legacy of freedom fighters to future generations.',
     bengaliDescription:
-      '২রা মার্চ ২০২৬ তারিখের আনন্দবাজার পত্রিকার কলকাতা সংস্করণে প্রকাশিত "বিপ্লবীকে স্মরণ" শীর্ষক সংবাদ প্রতিবেদন। এতে ৫২বি ইন্ডিয়ান মিরর স্ট্রিটে বঙ্গীয় সাহা সমিতির কার্যালয়ে বিপ্লবী গোপীনাথ সাহার ১০২তম প্রয়াণ দিবস উদযাপন, গোপীনাথ সাহা ও সমসাময়িক বিপ্লবীদের পরিজনদের উপস্থিতি এবং সম্পাদক সুবীর সাহার বক্তব্য নথিভুক্ত হয়েছে।',
+      '২রা মার্চ ২০২৬ তারিখের আনন্দবাজার পত্রিকার কলকাতা সংস্করণে প্রকাশিত "বিপ্লবীকে স্মরণ" শীর্ষক সংবাদ প্রতিবেদন। এতে ৫২বি ইন্ডিয়ান মিরর স্ট্রিটে বঙ্গীয় সাহা সমিতির কার্যালয়ে বিপ্লবী গোপীনাথ সাহার ১০২তম প্রয়াণ দিবস পালন, গোপীনাথ সাহা ও সমসাময়িক বিপ্লবীদের পরিজনদের উপস্থিতি এবং সম্পাদক সুবীর সাহার বক্তব্য নথিভুক্ত হয়েছে।',
     pages: [
       {
         src: '/assets/aistudio/WhatsApp_Image_2026-11-16_at_11.36.26_PM__1__f1018556.jpeg',
@@ -598,7 +598,7 @@ export const ARCHIVE_DOCUMENTS: ArchiveDocument[] = [
     contextNote:
       'Editorial Note: This clipping is preserved strictly as a historical newspaper report documenting public allegations and counter-statements at the time of publication, and must not be read as an established judicial finding.',
     bengaliContextNote:
-      'সম্পাদকীয় দ্রষ্টব্য: এটি শুধুমাত্র সংবাদপত্রে প্রকাশিত অভিযোগ ও উভয় পক্ষের বক্তব্যের ঐতিহাসিক মিডিয়া নথি হিসেবে সংরক্ষিত—একে কোনো প্রতিষ্ঠিত আদালতি রায় হিসেবে গণ্য করা উচিত নয়।',
+      'সম্পাদকীয় দ্রষ্টব্য: এটি শুধুমাত্র সংবাদপত্রে প্রকাশিত অভিযোগ ও উভয় পক্ষের বক্তব্যের ঐতিহাসিক মিডিয়া নথি হিসেবে সংরক্ষিত—একে কোনো প্রতিষ্ঠিত আদালতের রায় হিসেবে গণ্য করা উচিত নয়।',
     contextNoteTone: 'media',
     pages: [
       {
@@ -750,7 +750,7 @@ export const ARCHIVE_DOCUMENTS: ArchiveDocument[] = [
     description:
       'An original photograph from Bangiya Saha Samity’s social welfare archive capturing representatives formally presenting a new Lloyd Android TV during a community programme. Visual records such as this stand alongside written acknowledgements to document hands-on material support extended by members of the Samity.',
     bengaliDescription:
-      'বঙ্গীয় সাহা সমিতির সমাজকল্যাণ সংরক্ষণাগার থেকে সংগৃহীত এই মূল আলোকচিত্রে এক সামাজিক অনুষ্ঠানে প্রতিনিধিদের একটি নতুন লয়েড অ্যান্ড্রয়েড টিভি (Lloyd Android TV) হস্তান্তর করার মুহূর্ত ধারণ করা হয়েছে, যা সমিতির প্রত্যক্ষ সেবামূলক উদ্যোগের সাক্ষ্য বহন করে।',
+      'বঙ্গীয় সাহা সমিতির সমাজকল্যাণ সংরক্ষণাগার থেকে সংগৃহীত এই মূল আলোকচিত্রে এক সামাজিক অনুষ্ঠানে প্রতিনিধিদের একটি নতুন লয়েড অ্যান্ড্রয়েড টিভি (Lloyd Android TV) হস্তান্তরের মুহূর্তটি ফুটে উঠেছে, যা সমিতির প্রত্যক্ষ সেবামূলক উদ্যোগের সাক্ষ্য বহন করে।',
     isPhotograph: true,
     pages: [
       {
@@ -777,7 +777,7 @@ export const ARCHIVE_DOCUMENTS: ArchiveDocument[] = [
     description:
       'Photographed in front of the Bangiya Saha Samity (West Bengal Sunri Samaj) central office banner at 52B, Indian Mirror Street, this original image documents representatives handing over cartons of packaged food supplies (Anmol Marie Plus) for charitable distribution, capturing the organisation’s grassroots relief work.',
     bengaliDescription:
-      'কলকাতার ৫২বি, ইন্ডিয়ান মিরর স্ট্রিটে বঙ্গীয় সাহা সমিতির (পঃবঃ শুঁড়ি সমাজ) ব্যানারের সামনে ধারণকৃত এই মূল আলোকচিত্রে প্রতিনিধিদের খাদ্যসামগ্রীর (প্যাকেটজাত বিস্কুটের কার্টন) হস্তান্তরের দৃশ্য দেখা যাচ্ছে, যা সমিতির ধারাবাহিক মানবিক সহায়তার নিদর্শন।',
+      'কলকাতার ৫২বি, ইন্ডিয়ান মিরর স্ট্রিটে বঙ্গীয় সাহা সমিতির (প.ব. শুঁড়ি সমাজ) ব্যানারের সামনে তোলা এই মূল আলোকচিত্রে প্রতিনিধিদের খাদ্যসামগ্রীর (প্যাকেটজাত বিস্কুটের কার্টন) হস্তান্তরের দৃশ্য দেখা যাচ্ছে, যা সমিতির ধারাবাহিক মানবিক সহায়তার নিদর্শন।',
     isPhotograph: true,
     pages: [
       {

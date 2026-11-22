@@ -73,7 +73,7 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate }) => {
           </h1>
           <p className="text-blue-100 text-base sm:text-lg max-w-3xl leading-relaxed">
             {isBengali
-              ? '১৯৩৪ সালে প্রতিষ্ঠা, ১৯৩৬-৩৭ সালে সরকারি নিবন্ধন (পূর্বতন নং ০৪৫২২; নতুন নং SO969057) এবং ১৯৫০ সালে ড. বি. আর. আম্বেদকর কর্তৃক সংবিধানে তপশিলি স্বীকৃতি—৮৮ বছরের ঐতিহ্য ও সংগ্রামের সম্পূর্ণ চিত্র।'
+              ? '১৯৩৪ সালে প্রতিষ্ঠা, ১৯৩৬-৩৭ সালে সরকারি নিবন্ধন (পূর্বতন নং ০৪৫২২; নতুন নং SO969057) এবং ১৯৫০ সালে ড. বি. আর. আম্বেদকর কর্তৃক সংবিধানে তপশিলি জাতি হিসেবে স্বীকৃতি—৮৮ বছরের ঐতিহ্য ও সংগ্রামের সম্পূর্ণ চিত্র।'
               : 'Founded in 1934, registered in 1936-37 (Legacy Regd. No. 04522; New Regd. No. SO969057), and protected in the 1950 Constitution of India by Dr. B. R. Ambedkar—an inspiring chronicle of community advancement and resilience.'}
           </p>
         </div>
@@ -122,9 +122,14 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate }) => {
                 className="bg-white rounded-xl p-6 shadow-sm border border-slate-200 hover:border-blue-900 transition-all flex flex-col justify-between"
               >
                 <div className="space-y-3">
-                  <div className="flex items-center justify-between">
-                    <span className="text-lg font-bold font-serif-heading text-orange-600 bg-orange-50 px-3 py-1 rounded-lg border border-orange-200">
-                      {isBengali && item.year === '1934 - 1935' ? '১৯৩৪ - ১৯৩৫' : isBengali && item.year === '1936 - 1937' ? '১৯৩৬ - ১৯৩৭' : isBengali && item.year === '1950' ? '১৯৫০' : isBengali && item.year === '1956' ? '১৯৫৬' : isBengali && item.year === '2000' ? '২০০০' : isBengali && item.year === '2018 - 2026' ? '২০১৮ - ২০২৬' : item.year}
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <span className="text-base sm:text-lg font-bold font-serif-heading text-orange-600 bg-orange-50 px-3 py-1 rounded-lg border border-orange-200">
+                      {isBengali
+                        ? item.year
+                            .replace(/\d/g, (d) => ['০', '১', '২', '৩', '৪', '৫', '৬', '৭', '৮', '৯'][Number(d)])
+                            .replace(/&/g, 'ও')
+                            .replace(/Present/g, 'বর্তমান')
+                        : item.year}
                     </span>
                     <span className="text-xs font-semibold px-2.5 py-1 rounded bg-blue-50 text-blue-900">
                       {isBengali ? (item.bengaliBadge || item.badge) : item.badge}
@@ -151,9 +156,9 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate }) => {
 
       {/* 2 & 3. OUR MISSION & OUR VISION */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
           {/* Mission Card */}
-          <div className="bg-white rounded-2xl p-8 shadow-sm border-t-4 border-blue-900 border-x border-b border-slate-200 space-y-5">
+          <div className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border-t-4 border-blue-900 border-x border-b border-slate-200 space-y-5">
             <div className="w-12 h-12 rounded-xl bg-blue-100 text-blue-900 flex items-center justify-center">
               <ShieldCheck className="w-6 h-6" />
             </div>
@@ -183,7 +188,7 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate }) => {
           </div>
 
           {/* Vision Card */}
-          <div className="bg-white rounded-2xl p-8 shadow-sm border-t-4 border-orange-500 border-x border-b border-slate-200 space-y-5">
+          <div className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border-t-4 border-orange-500 border-x border-b border-slate-200 space-y-5">
             <div className="w-12 h-12 rounded-xl bg-orange-100 text-orange-600 flex items-center justify-center">
               <Sparkles className="w-6 h-6" />
             </div>
@@ -239,7 +244,7 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate }) => {
           </div>
 
           {/* Filter Tabs */}
-          <div className="flex flex-wrap items-center bg-slate-100 p-1.5 rounded-xl text-xs font-bold gap-1 border border-slate-200">
+          <div className="flex flex-wrap items-center bg-slate-100 p-1.5 rounded-xl text-xs font-bold gap-1 border border-slate-200 w-full md:w-auto">
             <button
               onClick={() => setActiveTab('all')}
               className={`px-3 py-1.5 rounded-lg transition-all cursor-pointer ${
@@ -321,8 +326,8 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate }) => {
                     />
                     <div className={`absolute inset-0 pointer-events-none ${isDefaultAvatar ? 'bg-gradient-to-t from-slate-900/25 via-transparent to-transparent' : 'bg-gradient-to-t from-slate-950/70 via-transparent to-transparent'}`}></div>
                     
-                    <div className="absolute top-3 right-3">
-                      <span className={`px-2.5 py-1 rounded-full text-xs font-bold shadow-xs ${
+                    <div className="absolute top-3 inset-x-3 flex justify-end pointer-events-none">
+                      <span className={`px-2.5 py-1 rounded-xl sm:rounded-full text-xs font-bold shadow-xs max-w-full text-right leading-tight ${
                         isAdvisory ? 'bg-amber-500 text-slate-950 font-black' :
                         isOfficeBearer ? 'bg-orange-600 text-white' :
                         isVicePres ? 'bg-blue-800 text-white' :
@@ -333,28 +338,28 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate }) => {
                     </div>
 
                     {member.district && (
-                      <div className="absolute bottom-2.5 left-3 px-2 py-0.5 rounded bg-black/60 backdrop-blur-xs text-[11px] text-amber-300 font-semibold flex items-center gap-1 border border-white/20">
-                        <MapPin className="w-3 h-3 text-orange-400" />
-                        <span>{isBengali ? (member.bengaliDistrict || member.district) : member.district}</span>
+                      <div className="absolute bottom-2.5 left-3 px-2 py-0.5 rounded bg-black/60 backdrop-blur-xs text-[11px] text-amber-300 font-semibold flex items-center gap-1 border border-white/20 max-w-[calc(100%-1.5rem)]">
+                        <MapPin className="w-3 h-3 text-orange-400 shrink-0" />
+                        <span className="truncate">{isBengali ? (member.bengaliDistrict || member.district) : member.district}</span>
                       </div>
                     )}
                   </div>
 
-                  <div className="p-6 space-y-3">
+                  <div className="p-5 sm:p-6 space-y-2.5">
                     <h3 className="text-xl font-serif-heading font-bold text-blue-950">
                       {isBengali ? member.bengaliName : member.name}
                     </h3>
-                    <div className="text-xs font-semibold text-orange-600 flex items-center gap-1.5">
-                      {isAdvisory ? <Crown className="w-3.5 h-3.5 text-amber-500" /> : <Award className="w-3.5 h-3.5 text-blue-900" />}
-                      <span>{isBengali ? member.bengaliRole : member.role}</span>
+                    <div className="text-xs font-semibold text-orange-600 flex items-start gap-1.5">
+                      {isAdvisory ? <Crown className="w-3.5 h-3.5 text-amber-500 shrink-0 mt-0.5" /> : <Award className="w-3.5 h-3.5 text-blue-900 shrink-0 mt-0.5" />}
+                      <span className="leading-snug">{isBengali ? member.bengaliRole : member.role}</span>
                     </div>
                   </div>
                 </div>
 
-                <div className="px-6 py-3 bg-slate-50 border-t border-slate-100 text-[11px] text-slate-500 flex items-center justify-between">
-                  <span>📍 {isBengali ? ((member as any).bengaliContactNote || '৫২বি ইন্ডিয়ান মিরর স্ট্রিট, কলকাতা') : (member.contactNote || '52B Indian Mirror St, Kolkata')}</span>
-                  <span className="font-semibold text-blue-900 flex items-center gap-1">
-                    <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600" />
+                <div className="px-5 sm:px-6 py-3 bg-slate-50 border-t border-slate-100 text-[11px] text-slate-500 flex items-center justify-between gap-3">
+                  <span className="min-w-0 leading-snug">📍 {isBengali ? ((member as any).bengaliContactNote || '৫২বি ইন্ডিয়ান মিরর স্ট্রিট, কলকাতা') : (member.contactNote || '52B Indian Mirror St, Kolkata')}</span>
+                  <span className="font-semibold text-blue-900 flex items-center gap-1 shrink-0">
+                    <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
                     <span>{isBengali ? 'অনুমোদিত' : 'Official'}</span>
                   </span>
                 </div>
@@ -384,23 +389,23 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate }) => {
         </div>
 
         {/* Notice Board Frame */}
-        <div className="bg-gradient-to-b from-amber-50/60 via-white to-slate-50 rounded-3xl border-4 border-emerald-800/30 p-6 sm:p-10 shadow-lg relative overflow-hidden">
+        <div className="bg-gradient-to-b from-amber-50/60 via-white to-slate-50 rounded-3xl border-4 border-emerald-800/30 p-4 sm:p-8 lg:p-10 shadow-lg relative overflow-hidden">
           {/* Official Notice Header */}
-          <div className="text-center pb-8 border-b-2 border-emerald-800/20 space-y-2">
-            <div className="inline-block px-3 py-1 rounded-full bg-emerald-100 text-emerald-900 text-xs font-bold uppercase tracking-widest border border-emerald-300">
+          <div className="text-center pb-6 sm:pb-8 border-b-2 border-emerald-800/20 space-y-2">
+            <div className="inline-block px-3 py-1.5 sm:py-1 rounded-2xl sm:rounded-full bg-emerald-100 text-emerald-900 text-xs font-bold uppercase tracking-wider sm:tracking-widest border border-emerald-300 max-w-full leading-snug">
               {isBengali ? "বঙ্গীয় সাহা সমিতি • পশ্চিমবঙ্গ 'শুঁড়ি' সমাজ" : "BANGIYA SAHA SAMITY • West Bengal 'Sunri' Samaj"}
             </div>
             <p className="text-xs sm:text-sm font-semibold text-blue-950">
               {isBengali ? '৫২বি, ইন্ডিয়ান মিরর স্ট্রিট, কলকাতা-৭০০০১৩ (জি. ডি. হাসপাতালের বিপরীতে), তালতলা' : '52B, INDIAN MIRROR STREET, KOLKATA-700013 (Opposite G. D. Hospital), Taltala'}
             </p>
-            <div className="text-xs sm:text-sm text-slate-700 font-mono flex flex-wrap items-center justify-center gap-x-4 gap-y-1 pt-1">
+            <div className="text-xs sm:text-sm text-slate-700 font-mono flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 pt-1">
               <span className="flex items-center gap-1.5">
-                <Phone className="w-3.5 h-3.5 text-orange-600" />
+                <Phone className="w-3.5 h-3.5 text-orange-600 shrink-0" />
                 <span>{isBengali ? 'ফোন: ০৩৩-২২২৭১৫৯৯ / ৯৪৩৩০৪১৫৯৭' : 'Phone: 033-22271599 / 9433041597 (M)'}</span>
               </span>
-              <span>•</span>
-              <span className="flex items-center gap-1.5">
-                <Mail className="w-3.5 h-3.5 text-blue-900" />
+              <span className="hidden sm:inline" aria-hidden="true">•</span>
+              <span className="flex items-center gap-1.5 break-all sm:break-normal">
+                <Mail className="w-3.5 h-3.5 text-blue-900 shrink-0" />
                 <span>{isBengali ? 'ইমেল: bangiyasahasamity1@gmail.com' : 'E-mail: bangiyasahasamity1@gmail.com'}</span>
               </span>
             </div>
@@ -412,7 +417,7 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate }) => {
           <div className="pt-8 space-y-10">
             {/* 1. ADVISORY BOARD */}
             <div className="text-center space-y-4">
-              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-emerald-800 text-white font-serif-heading font-bold text-sm tracking-widest uppercase shadow-sm">
+              <div className="inline-flex items-center justify-center gap-2 px-4 py-1.5 rounded-2xl sm:rounded-full bg-emerald-800 text-white font-serif-heading font-bold text-xs sm:text-sm tracking-wider sm:tracking-widest uppercase shadow-sm max-w-full leading-snug">
                 <span>{isBengali ? '— উপদেষ্টা মণ্ডলী —' : '— ADVISORY BOARD (উপদেষ্টা মণ্ডলী) —'}</span>
               </div>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-3xl mx-auto pt-2">
@@ -436,7 +441,7 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate }) => {
                     {isBengali ? 'কৃষ্ণ কান্ত সাহা' : 'KRISHNA KANTA SAHA'}
                   </h4>
                   <p className="text-xs text-slate-600 font-medium">
-                    {isBengali ? 'কৃষ্ণ কান্ত সাহা (কেষ্ট দা) — প্রধান উপদেষ্টা' : 'Veteran Community Patron & Elder Guide'}
+                    {isBengali ? 'কৃষ্ণ কান্ত সাহা — প্রধান উপদেষ্টা' : 'Veteran Community Patron & Elder Guide'}
                   </p>
                 </div>
               </div>
@@ -460,7 +465,7 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate }) => {
             {/* 3. VICE PRESIDENTS (8 Members in exact numbered format from document) */}
             <div className="space-y-4">
               <div className="text-center">
-                <span className="inline-block px-4 py-1 rounded-full bg-red-600 text-white text-xs font-extrabold uppercase tracking-wider shadow-xs">
+                <span className="inline-block px-4 py-1.5 sm:py-1 rounded-2xl sm:rounded-full bg-red-600 text-white text-xs font-extrabold uppercase tracking-wider shadow-xs max-w-full leading-snug">
                   {isBengali ? 'সহ-সভাপতিমণ্ডলী (৮ জন বিশিষ্ট সদস্য)' : "VICE PRESIDENT'S (সহ-সভাপতিমণ্ডলী)"}
                 </span>
               </div>
@@ -468,20 +473,20 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate }) => {
                 {VICE_PRESIDENTS_LIST.map((vp) => (
                   <div 
                     key={vp.slNo}
-                    className="p-3.5 bg-white rounded-xl border border-slate-200 hover:border-blue-900 transition-all flex items-center justify-between shadow-2xs"
+                    className="p-3.5 bg-white rounded-xl border border-slate-200 hover:border-blue-900 transition-all flex items-center justify-between gap-2.5 shadow-2xs"
                   >
-                    <div className="flex items-center gap-3">
+                    <div className="flex items-center gap-3 min-w-0">
                       <span className="w-6 h-6 rounded-full bg-blue-100 text-blue-900 font-bold text-xs flex items-center justify-center shrink-0">
                         {isBengali ? (vp.slNo === 1 ? '১' : vp.slNo === 2 ? '২' : vp.slNo === 3 ? '৩' : vp.slNo === 4 ? '৪' : vp.slNo === 5 ? '৫' : vp.slNo === 6 ? '৬' : vp.slNo === 7 ? '৭' : '৮') : vp.slNo}
                       </span>
-                      <div>
-                        <div className="font-bold text-blue-950 text-sm">
+                      <div className="min-w-0">
+                        <div className="font-bold text-blue-950 text-sm leading-snug">
                           {isBengali ? vp.bengaliName : vp.name}
                         </div>
                       </div>
                     </div>
                     {vp.district && (
-                      <span className="text-[11px] font-bold px-2 py-0.5 rounded bg-orange-50 text-orange-700 border border-orange-200">
+                      <span className="text-[11px] font-bold px-2 py-0.5 rounded bg-orange-50 text-orange-700 border border-orange-200 shrink-0">
                         {isBengali ? (vp.bengaliDistrict || vp.district) : vp.district}
                       </span>
                     )}
@@ -553,7 +558,7 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate }) => {
             {/* 6. EXECUTIVE COMMITTEE (16 Members in 2-column numbered roster) */}
             <div className="space-y-4">
               <div className="text-center">
-                <span className="inline-block px-4 py-1 rounded-full bg-red-600 text-white text-xs font-extrabold uppercase tracking-wider shadow-xs">
+                <span className="inline-block px-4 py-1.5 sm:py-1 rounded-2xl sm:rounded-full bg-red-600 text-white text-xs font-extrabold uppercase tracking-wider shadow-xs max-w-full leading-snug">
                   {isBengali ? 'কার্যনির্বাহী পরিষদ (১৬ জন সদস্য)' : 'EXECUTIVE COMMITTEE (কার্যনির্বাহী পরিষদ - ১৬ জন সদস্য)'}
                 </span>
               </div>
@@ -561,18 +566,18 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate }) => {
                 {EXECUTIVE_COMMITTEE_LIST.map((member) => (
                   <div 
                     key={member.slNo}
-                    className="p-3 bg-white rounded-xl border border-slate-200 hover:border-emerald-700/50 hover:bg-emerald-50/20 transition-all flex items-center justify-between text-xs"
+                    className="p-3 bg-white rounded-xl border border-slate-200 hover:border-emerald-700/50 hover:bg-emerald-50/20 transition-all flex items-center justify-between gap-2.5 text-xs"
                   >
-                    <div className="flex items-center gap-2.5">
+                    <div className="flex items-center gap-2.5 min-w-0">
                       <span className="w-5 h-5 rounded-full bg-emerald-100 text-emerald-900 font-bold text-[11px] flex items-center justify-center shrink-0">
                         {isBengali ? (member.slNo === 1 ? '১' : member.slNo === 2 ? '২' : member.slNo === 3 ? '৩' : member.slNo === 4 ? '৪' : member.slNo === 5 ? '৫' : member.slNo === 6 ? '৬' : member.slNo === 7 ? '৭' : member.slNo === 8 ? '৮' : member.slNo === 9 ? '৯' : member.slNo === 10 ? '১০' : member.slNo === 11 ? '১১' : member.slNo === 12 ? '১২' : member.slNo === 13 ? '১৩' : member.slNo === 14 ? '১৪' : member.slNo === 15 ? '১৫' : '১৬') : member.slNo}
                       </span>
-                      <div>
-                        <span className="font-bold text-slate-900">{isBengali ? member.bengaliName : member.name}</span>
+                      <div className="min-w-0">
+                        <span className="font-bold text-slate-900 leading-snug">{isBengali ? member.bengaliName : member.name}</span>
                       </div>
                     </div>
                     {member.district && (
-                      <span className="text-[10px] font-bold px-2 py-0.5 rounded bg-slate-100 text-blue-900 border border-slate-200">
+                      <span className="text-[10px] font-bold px-2 py-0.5 rounded bg-slate-100 text-blue-900 border border-slate-200 shrink-0">
                         {isBengali ? (member.bengaliDistrict || member.district) : member.district}
                       </span>
                     )}
@@ -611,17 +616,17 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate }) => {
                 key={level.level}
                 className="bg-white rounded-2xl p-5 sm:p-6 border border-slate-200 shadow-xs hover:border-blue-900 hover:shadow-md transition-all space-y-2 relative"
               >
-                <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-2.5">
-                  <div className="flex items-center gap-2">
-                    <span className="w-7 h-7 rounded-lg bg-orange-600 text-white font-bold text-xs flex items-center justify-center shadow-xs">
+                <div className="flex flex-wrap items-start sm:items-center justify-between gap-2 border-b border-slate-100 pb-2.5">
+                  <div className="flex items-start sm:items-center gap-2.5 min-w-0 flex-1">
+                    <span className="w-7 h-7 rounded-lg bg-orange-600 text-white font-bold text-xs flex items-center justify-center shadow-xs shrink-0 mt-0.5 sm:mt-0">
                       {isBengali ? (idx === 0 ? '১' : idx === 1 ? '২' : idx === 2 ? '৩' : idx === 3 ? '৪' : '৫') : idx + 1}
                     </span>
-                    <h3 className="font-serif-heading font-bold text-blue-950 text-base sm:text-lg">
+                    <h3 className="font-serif-heading font-bold text-blue-950 text-base sm:text-lg leading-snug">
                       {isBengali ? level.bengaliLevel : level.level}
                     </h3>
                   </div>
-                  <span className="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-blue-50 text-blue-900 border border-blue-200">
-                    {isBengali ? `${idx === 0 ? '১' : idx === 1 ? '২' : idx === 2 ? '৩' : idx === 3 ? '৪' : '৫'}-ম স্তর` : `Tier ${idx + 1}`}
+                  <span className="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-blue-50 text-blue-900 border border-blue-200 shrink-0">
+                    {isBengali ? (['১ম স্তর', '২য় স্তর', '৩য় স্তর', '৪র্থ স্তর', '৫ম স্তর'][idx] || `${idx + 1}ম স্তর`) : `Tier ${idx + 1}`}
                   </span>
                 </div>
 
@@ -634,7 +639,7 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate }) => {
                   {idx === 0 && (
                     <>
                       <span className="px-2 py-0.5 rounded bg-amber-50 text-amber-900 font-medium">{isBengali ? 'শ্রীমতী নমিতা সাহা (প্রাক্তন বিধায়ক)' : 'Mrs. Namita Saha (Ex-MLA)'}</span>
-                      <span className="px-2 py-0.5 rounded bg-amber-50 text-amber-900 font-medium">{isBengali ? 'কৃষ্ণ কান্ত সাহা (কেষ্ট দা)' : 'Krishna Kanta Saha (Kesto Da)'}</span>
+                      <span className="px-2 py-0.5 rounded bg-amber-50 text-amber-900 font-medium">{isBengali ? 'কৃষ্ণ কান্ত সাহা' : 'Krishna Kanta Saha'}</span>
                     </>
                   )}
                   {idx === 1 && (
@@ -686,7 +691,7 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate }) => {
                 </div>
                 <p>
                   {isBengali
-                    ? 'সমগ্র পশ্চিমবঙ্গের শুঁড়ি সমাজের প্রতিটি জেলার প্রতিনিধিত্ব নিশ্চিত করতে সহ-সভাপতি ও কার্যনির্বাহী পরিষদে বীরভূম, বাঁকুড়া, হুগলি, হাওড়া ও ২৪ পরগনার সদস্যরা অন্তর্ভুক্ত।'
+                    ? 'সমগ্র পশ্চিমবঙ্গের শুঁড়ি সমাজের প্রতিটি জেলার প্রতিনিধিত্ব নিশ্চিত করতে সহ-সভাপতি ও কার্যনির্বাহী পরিষদে বীরভূম, বাঁকুড়া, হুগলি, হাওড়া, উত্তর ২৪ পরগনা ও কলকাতার সদস্যরা অন্তর্ভুক্ত।'
                     : 'Balanced regional representation ensures active council members from Bankura, Birbhum, Hooghly, Howrah, North 24 Parganas, and Kolkata.'}
                 </p>
               </div>

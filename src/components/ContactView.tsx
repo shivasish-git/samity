@@ -82,7 +82,7 @@ export const ContactView: React.FC = () => {
           </h1>
           <p className="text-blue-100 text-base sm:text-lg max-w-3xl leading-relaxed">
             {isBengali
-              ? 'সদস্যপদ, ছাত্রাবাস ভর্তি, আইনি পরামর্শ অথবা সাধারণ জিজ্ঞাসার জন্য আমাদের সেন্ট্রাল কলকাতা কার্যালয়ে সরাসরি আসুন অথবা অনলাইনে বার্তা পাঠান।'
+              ? 'সদস্যপদ, ছাত্রাবাস ভর্তি, আইনি পরামর্শ অথবা সাধারণ জিজ্ঞাসার জন্য মধ্য কলকাতায় আমাদের কেন্দ্রীয় কার্যালয়ে সরাসরি আসুন অথবা অনলাইনে বার্তা পাঠান।'
               : 'Visit our Central Secretariat opposite G.D. Hospital in Taltala, Kolkata, or get in touch regarding student hostel accommodations, SC certificate guidance, and donations.'}
           </p>
         </div>
@@ -94,10 +94,10 @@ export const ContactView: React.FC = () => {
           {/* 1. CONTACT INFORMATION (Offices, Phone, Email, Visiting Hours) */}
           <div className="lg:col-span-5 space-y-6">
             {/* Registered Head Office */}
-            <div className="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-slate-200 space-y-4">
-              <div className="flex items-center gap-2 text-xs font-bold text-orange-600 uppercase tracking-wider">
-                <Building2 className="w-4 h-4" />
-                <span>{isBengali ? 'কেন্দ্রীয় কার্যালয়, ছাত্রাবাস ও অতিথি কক্ষ' : 'Registered Central Office, Hostel & Guest Room'}</span>
+            <div className="bg-white rounded-3xl p-5 sm:p-8 shadow-sm border border-slate-200 space-y-4">
+              <div className="flex items-start gap-2 text-xs font-bold text-orange-600 uppercase tracking-wider">
+                <Building2 className="w-4 h-4 shrink-0 mt-0.5" />
+                <span className="leading-snug">{isBengali ? 'কেন্দ্রীয় কার্যালয়, ছাত্রাবাস ও অতিথি কক্ষ' : 'Registered Central Office, Hostel & Guest Room'}</span>
               </div>
               
               <div className="space-y-2 text-sm text-slate-700">
@@ -107,37 +107,37 @@ export const ContactView: React.FC = () => {
                 <p className="text-xs text-slate-500">
                   {isBengali ? (NGO_DETAILS.bengaliHeadOffice?.landmark || 'জি. ডি. হাসপাতালের বিপরীতে — কেন্দ্রীয় কার্যালয়, ছাত্রাবাস ও অতিথি কক্ষ') : NGO_DETAILS.headOffice.landmark}
                 </p>
-                <p className="text-xs font-semibold text-blue-900 bg-blue-50/70 px-3 py-2 rounded-lg border border-blue-100">
+                <p className="text-xs font-semibold text-blue-900 bg-blue-50/70 px-3 py-2 rounded-lg border border-blue-100 leading-relaxed">
                   {isBengali
                     ? '• সমাজের সদস্যদের জন্য অতিথি কক্ষের (Guest Room) সুবিধা উপলব্ধ রয়েছে • ৩২ জন ছাত্র ও ২০ জন ছাত্রীর জন্য ছাত্রাবাসের আবাসিক ব্যবস্থা রয়েছে'
                     : '• Guest Room facility available for community members • Hostel accommodation facility for 32 boys & 20 girls'}
                 </p>
-                <div className="inline-block px-2.5 py-1 rounded bg-blue-50 text-blue-900 font-mono text-xs font-bold">
+                <div className="inline-block px-2.5 py-1 rounded bg-blue-50 text-blue-900 font-mono text-xs font-bold max-w-full break-words">
                   {isBengali ? NGO_DETAILS.bengaliHeadOffice.regdNo : NGO_DETAILS.headOffice.regdNo}
                 </div>
               </div>
 
-              <div className="pt-2 border-t border-slate-100 space-y-2 text-xs text-slate-600">
-                <div className="flex items-center gap-2.5">
-                  <Phone className="w-4 h-4 text-orange-600 shrink-0" />
-                  <span>{isBengali ? (NGO_DETAILS.bengaliHeadOffice?.phone || '০৩৩-২২২৭১৫৯৯ / ৯৪৩৩০৪১৫৯৭') : NGO_DETAILS.headOffice.phone}</span>
+              <div className="pt-2 border-t border-slate-100 space-y-2.5 text-xs text-slate-600">
+                <div className="flex items-start gap-2.5">
+                  <Phone className="w-4 h-4 text-orange-600 shrink-0 mt-0.5" />
+                  <span className="leading-snug">{isBengali ? (NGO_DETAILS.bengaliHeadOffice?.phone || '০৩৩-২২২৭১৫৯৯ / ৯৪৩৩০৪১৫৯৭') : NGO_DETAILS.headOffice.phone}</span>
                 </div>
-                <div className="flex items-center gap-2.5">
-                  <Mail className="w-4 h-4 text-blue-900 shrink-0" />
-                  <span>{NGO_DETAILS.headOffice.email}</span>
+                <div className="flex items-start gap-2.5">
+                  <Mail className="w-4 h-4 text-blue-900 shrink-0 mt-0.5" />
+                  <span className="break-all sm:break-normal leading-snug">{NGO_DETAILS.headOffice.email}</span>
                 </div>
-                <div className="flex items-center gap-2.5">
-                  <Clock className="w-4 h-4 text-slate-400 shrink-0" />
-                  <span>{isBengali ? 'সোম - শনি: সকাল ১০:০০ - সন্ধ্যা ৭:০০ | রবি: সকাল ১১:০০ - বিকাল ৪:০০' : NGO_DETAILS.headOffice.visitingHours}</span>
+                <div className="flex items-start gap-2.5">
+                  <Clock className="w-4 h-4 text-slate-400 shrink-0 mt-0.5" />
+                  <span className="leading-snug">{isBengali ? 'সোম - শনি: সকাল ১০:০০ - সন্ধ্যা ৭:০০ | রবি: সকাল ১১:০০ - বিকাল ৪:০০' : NGO_DETAILS.headOffice.visitingHours}</span>
                 </div>
               </div>
             </div>
 
             {/* Foundational Historic Temple Site */}
-            <div className="bg-white rounded-3xl p-6 shadow-sm border border-slate-200 space-y-3">
-              <div className="flex items-center gap-2 text-xs font-bold text-blue-900 uppercase tracking-wider">
-                <MapPin className="w-4 h-4 text-orange-500" />
-                <span>{isBengali ? 'ঐতিহাসিক জন্মস্থান (প্রতিষ্ঠা ১৯৩৪)' : 'Foundational Birthplace (1934)'}</span>
+            <div className="bg-white rounded-3xl p-5 sm:p-6 shadow-sm border border-slate-200 space-y-3">
+              <div className="flex items-start gap-2 text-xs font-bold text-blue-900 uppercase tracking-wider">
+                <MapPin className="w-4 h-4 text-orange-500 shrink-0 mt-0.5" />
+                <span className="leading-snug">{isBengali ? 'ঐতিহাসিক জন্মস্থান (প্রতিষ্ঠা ১৯৩৪)' : 'Foundational Birthplace (1934)'}</span>
               </div>
               <div className="text-sm text-slate-700 space-y-1">
                 <div className="font-bold text-blue-950">{isBengali ? (NGO_DETAILS.bengaliRegisteredSite?.templeName || 'মা জগৎ জননী মন্দির') : NGO_DETAILS.registeredSite.templeName}</div>
@@ -147,17 +147,17 @@ export const ContactView: React.FC = () => {
             </div>
 
             {/* Helpline / Emergency Cell */}
-            <div className="p-6 rounded-3xl bg-gradient-to-br from-blue-950 to-blue-900 text-white space-y-2 border border-blue-800">
-              <div className="font-bold text-orange-400 text-xs uppercase tracking-wider flex items-center gap-1.5">
-                <ShieldAlert className="w-4 h-4" />
-                <span>{isBengali ? 'তপশিলি জাতি সহায়তা ও ছাত্রাবাস হেল্পলাইন' : 'Community SC Assistance Cell'}</span>
+            <div className="p-5 sm:p-6 rounded-3xl bg-gradient-to-br from-blue-950 to-blue-900 text-white space-y-2 border border-blue-800">
+              <div className="font-bold text-orange-400 text-xs uppercase tracking-wider flex items-start gap-1.5">
+                <ShieldAlert className="w-4 h-4 shrink-0 mt-0.5" />
+                <span className="leading-snug">{isBengali ? 'তপশিলি জাতি সহায়তা ও ছাত্রাবাস হেল্পলাইন' : 'Community SC Assistance Cell'}</span>
               </div>
               <p className="text-xs text-blue-100">
                 {isBengali
                   ? 'তপশিলি জাতি শংসাপত্র সংক্রান্ত সমস্যা বা জরুরি ছাত্রাবাস আবাসনের জন্য কল করুন:'
                   : 'For caste certificate verification inquiries, educational bursaries, or student lodging:'}
               </p>
-              <div className="text-lg font-mono font-bold text-white pt-1">
+              <div className="text-base sm:text-lg font-mono font-bold text-white pt-1 break-words">
                 {isBengali ? '০৩৩-২২২৭১৫৯৯ / ৯৪৩৩০৪১৫৯৭ (মোবাইল)' : '033-22271599 / 9433041597 (M)'}
               </div>
             </div>
@@ -166,7 +166,7 @@ export const ContactView: React.FC = () => {
           {/* 2. CONTACT FORM & 3. INTERACTIVE MAP SECTION */}
           <div className="lg:col-span-7 space-y-8">
             {/* Contact Form */}
-            <div className="bg-white rounded-3xl p-6 sm:p-10 shadow-sm border border-slate-200 space-y-6">
+            <div className="bg-white rounded-3xl p-5 sm:p-10 shadow-sm border border-slate-200 space-y-6">
               <div className="border-l-4 border-blue-900 pl-4 space-y-1">
                 <span className="text-xs font-bold uppercase tracking-widest text-orange-600">
                   {isBengali ? 'বার্তা পাঠান' : 'Direct Message'}
@@ -250,7 +250,7 @@ export const ContactView: React.FC = () => {
                         name="email"
                         value={formData.email}
                         onChange={handleChange}
-                        placeholder={isBengali ? 'ইমেল ঠিকানা (যেমনঃ name@example.com)' : 'name@example.com'}
+                        placeholder={isBengali ? 'ইমেল ঠিকানা (যেমন: name@example.com)' : 'name@example.com'}
                         className="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-blue-900 focus:ring-2 focus:ring-blue-900/10 text-xs sm:text-sm outline-none transition-all"
                       />
                     </div>
@@ -307,24 +307,24 @@ export const ContactView: React.FC = () => {
 
             {/* Interactive Map Visual Representation */}
             <div className="bg-white rounded-3xl overflow-hidden shadow-sm border border-slate-200">
-              <div className="p-5 bg-slate-50 border-b border-slate-200 flex items-center justify-between">
-                <div className="flex items-center gap-2 text-xs font-bold text-blue-950">
-                  <MapPin className="w-4 h-4 text-orange-600" />
-                  <span>{isBengali ? 'কলকাতা কেন্দ্রীয় কার্যালয়ের মানচিত্র' : 'Kolkata Central Office Location Map'}</span>
+              <div className="p-4 sm:p-5 bg-slate-50 border-b border-slate-200 flex flex-wrap items-center justify-between gap-2">
+                <div className="flex items-center gap-2 text-xs font-bold text-blue-950 min-w-0">
+                  <MapPin className="w-4 h-4 text-orange-600 shrink-0" />
+                  <span className="leading-snug">{isBengali ? 'কলকাতা কেন্দ্রীয় কার্যালয়ের মানচিত্র' : 'Kolkata Central Office Location Map'}</span>
                 </div>
                 <a
                   href="https://maps.google.com/?q=52B+Indian+Mirror+Street+Kolkata"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-xs font-bold text-blue-900 hover:text-orange-600 flex items-center gap-1"
+                  className="text-xs font-bold text-blue-900 hover:text-orange-600 flex items-center gap-1 shrink-0 whitespace-nowrap"
                 >
                   <span>{isBengali ? 'গুগল ম্যাপে খুলুন' : 'Open in Google Maps'}</span>
-                  <ExternalLink className="w-3.5 h-3.5" />
+                  <ExternalLink className="w-3.5 h-3.5 shrink-0" />
                 </a>
               </div>
 
               {/* Map Canvas / Embed Simulation */}
-              <div className="relative aspect-[16/8] bg-slate-200 overflow-hidden flex items-center justify-center">
+              <div className="relative aspect-[4/3] sm:aspect-[16/8] bg-slate-200 overflow-hidden flex items-center justify-center">
                 <iframe
                   title="Bangiya Saha Samity Location"
                   className="w-full h-full border-0"
@@ -335,7 +335,7 @@ export const ContactView: React.FC = () => {
               </div>
 
               <div className="p-4 text-xs text-slate-500 bg-white">
-                💡 <span className="font-semibold text-slate-700">{isBengali ? 'দিকনির্দেশনা:' : 'Direction hint:'}</span> {isBengali ? 'জি. ডি. হাসপাতালের বিপরীতে, তালতলা, কলকাতা – ৭০০০১৩। এসপ্ল্যানেড / চাঁদনি চক / শিয়ালদহ স্টেশন থেকে সহজে গম্য।' : 'Opposite G.D. Hospital, Taltala, Kolkata – 700013. Accessible from Esplanade / Chandni Chowk / Sealdah Railway Station.'}
+                💡 <span className="font-semibold text-slate-700">{isBengali ? 'দিকনির্দেশনা:' : 'Direction hint:'}</span> {isBengali ? 'জি. ডি. হাসপাতালের বিপরীতে, তালতলা, কলকাতা – ৭০০০১৩। এসপ্ল্যানেড / চাঁদনি চক / শিয়ালদহ স্টেশন থেকে সহজেই পৌঁছানো যায়।' : 'Opposite G.D. Hospital, Taltala, Kolkata – 700013. Accessible from Esplanade / Chandni Chowk / Sealdah Railway Station.'}
               </div>
             </div>
           </div>

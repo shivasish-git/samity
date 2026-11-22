@@ -101,7 +101,7 @@ function MainApp() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900 font-sans selection:bg-orange-500 selection:text-white">
+    <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900 font-sans selection:bg-orange-500 selection:text-white overflow-x-clip">
       {/* Sticky White & Blue Header with Saffron Accents */}
       <Navbar
         activePage={activePage}

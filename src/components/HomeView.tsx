@@ -31,7 +31,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate }) => {
   return (
     <div className="space-y-16 pb-12">
       {/* 1. HERO SECTION (As requested) */}
-      <section className="relative bg-gradient-to-b from-blue-900 via-blue-950 to-slate-900 text-white pt-12 pb-20 border-b-4 border-orange-500">
+      <section className="relative bg-gradient-to-b from-blue-900 via-blue-950 to-slate-900 text-white pt-8 pb-14 sm:pt-12 sm:pb-20 border-b-4 border-orange-500">
         {/* Subtle decorative background pattern */}
         <div 
           className="absolute inset-0 opacity-[0.05] pointer-events-none"
@@ -44,40 +44,40 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate }) => {
         />
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10">
             {/* Left: Main Titles and Action Buttons */}
-            <div className="lg:col-span-7 space-y-6">
+            <div className="lg:col-span-7 space-y-5 sm:space-y-6">
               {/* Exact Requested Headline */}
-              <h1 className="text-3xl sm:text-4xl md:text-5xl font-serif-heading font-bold text-white leading-[1.2] tracking-tight">
+              <h1 className="text-2xl min-[380px]:text-3xl sm:text-4xl md:text-5xl font-serif-heading font-bold text-white leading-[1.2] tracking-tight">
                 {isBengali 
                   ? 'ঐক্য, ঐতিহ্য ও সামাজিক উন্নয়নের মাধ্যমে শুঁড়ি সমাজের ক্ষমতায়ন'
                   : 'Empowering the Sunri Community Through Unity, Heritage & Social Development'}
               </h1>
 
               {/* Exact Requested Subheadline */}
-              <p className="text-lg sm:text-xl text-blue-100/90 leading-relaxed font-normal">
+              <p className="text-base sm:text-xl text-blue-100/90 leading-relaxed font-normal">
                 {isBengali
                   ? 'আমাদের সমৃদ্ধ সাংস্কৃতিক ঐতিহ্য অক্ষুণ্ণ রেখে একটি উন্নত ও স্বনির্ভর ভবিষ্যৎ নির্মাণ।'
                   : 'Building a stronger future while preserving our rich cultural heritage.'}
               </p>
 
               {/* Summary bullets of verified facts */}
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-blue-100/80 pt-1">
-                <div className="flex items-center gap-2">
-                  <CheckCircle2 className="w-4 h-4 text-orange-400 shrink-0" />
-                  <span>{isBengali ? '৭৭ মানিকতলা স্ট্রিট (সিমলা), ওঁ জগৎ জননী মন্দিরের পাশে শুভ প্রতিষ্ঠা (১৯৩৪)' : 'Founded 1934 at 77 Maniktala St (Simla), beside Jagat Janani Temple'}</span>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-blue-100/85 pt-1">
+                <div className="flex items-start gap-2">
+                  <CheckCircle2 className="w-4 h-4 text-orange-400 shrink-0 mt-0.5" />
+                  <span className="leading-snug">{isBengali ? '৭৭ মানিকতলা স্ট্রিট (সিমলা), মা জগৎ জননী মন্দিরের পাশে প্রতিষ্ঠিত (১৯৩৪)' : 'Founded 1934 at 77 Maniktala St (Simla), beside Jagat Janani Temple'}</span>
                 </div>
-                <div className="flex items-center gap-2">
-                  <CheckCircle2 className="w-4 h-4 text-orange-400 shrink-0" />
-                  <span>{isBengali ? '৫২বি ইন্ডিয়ান মিরর স্ট্রিটে ৪ তলা কেন্দ্রীয় কার্যালয় (স্থাপিত ১৯৫৬)' : '4-Storey Central Office at 52B Indian Mirror St (Est. 1956)'}</span>
+                <div className="flex items-start gap-2">
+                  <CheckCircle2 className="w-4 h-4 text-orange-400 shrink-0 mt-0.5" />
+                  <span className="leading-snug">{isBengali ? '৫২বি ইন্ডিয়ান মিরর স্ট্রিটে চারতলা কেন্দ্রীয় কার্যালয় (স্থাপিত ১৯৫৬)' : '4-Storey Central Office at 52B Indian Mirror St (Est. 1956)'}</span>
                 </div>
-                <div className="flex items-center gap-2">
-                  <CheckCircle2 className="w-4 h-4 text-orange-400 shrink-0" />
-                  <span>{isBengali ? '৩২ জন ছাত্র ও ২০ জন ছাত্রীর ছাত্রাবাস ও অতিথি কক্ষ' : 'Hostel Facility for 32 Boys & 20 Girls & Member Guest Room'}</span>
+                <div className="flex items-start gap-2">
+                  <CheckCircle2 className="w-4 h-4 text-orange-400 shrink-0 mt-0.5" />
+                  <span className="leading-snug">{isBengali ? '৩২ জন ছাত্র ও ২০ জন ছাত্রীর ছাত্রাবাস ও অতিথি কক্ষ' : 'Hostel Facility for 32 Boys & 20 Girls & Member Guest Room'}</span>
                 </div>
-                <div className="flex items-center gap-2">
-                  <CheckCircle2 className="w-4 h-4 text-orange-400 shrink-0" />
-                  <span>{isBengali ? 'সুপ্রিম কোর্টের ঐতিহাসিক জয় (৫ সেপ্টেম্বর ২০০০)' : 'Supreme Court Victory Restoring SC (2000)'}</span>
+                <div className="flex items-start gap-2">
+                  <CheckCircle2 className="w-4 h-4 text-orange-400 shrink-0 mt-0.5" />
+                  <span className="leading-snug">{isBengali ? 'সুপ্রিম কোর্টের ঐতিহাসিক জয় (৫ সেপ্টেম্বর ২০০০)' : 'Supreme Court Victory Restoring SC (2000)'}</span>
                 </div>
               </div>
 
@@ -118,7 +118,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate }) => {
                     <div className="absolute bottom-2.5 inset-x-2.5 text-white">
                       <p className="text-[11px] italic text-blue-100 leading-snug font-serif-heading line-clamp-3">
                         {isBengali 
-                          ? '"১৯৩৪ সালে মা জগৎ জননী মন্দিরে শুরু হয়ে আজ ৩২ জন ছাত্র ও ২০ জন ছাত্রীর ছাত্রাবাস আবাসন ও সমাজের সদস্যদের অতিথি কক্ষসহ পশ্চিমবঙ্গের শুঁড়ি সমাজের আশ্রয়স্থল।"'
+                          ? '"১৯৩৪ সালে মা জগৎ জননী মন্দিরে শুরু হয়ে আজ ৩২ জন ছাত্র ও ২০ জন ছাত্রীর ছাত্রাবাস ও সমাজের সদস্যদের জন্য অতিথি কক্ষসহ পশ্চিমবঙ্গের শুঁড়ি সমাজের আশ্রয়স্থল।"'
                           : '"Founded in 1934 at Maa Jagat Janani Temple, growing into our Central Office with hostel accommodation for 32 boys & 20 girls and a Guest Room for community members."'}
                       </p>
                       <p className="text-[10px] text-amber-300 font-semibold pt-0.5">
@@ -135,7 +135,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate }) => {
 
       {/* 2. ABOUT PREVIEW (Brief introduction to Bangiya Saha Samity) */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="bg-white rounded-2xl p-8 sm:p-10 shadow-sm border border-slate-200">
+        <div className="bg-white rounded-2xl p-5 sm:p-8 lg:p-10 shadow-sm border border-slate-200">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-8 space-y-4">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 text-blue-800 text-xs font-bold uppercase tracking-wider">
@@ -218,9 +218,9 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate }) => {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
           {/* Mission Card */}
-          <div className="bg-white rounded-2xl p-8 shadow-sm border-t-4 border-blue-900 border-x border-b border-slate-200 space-y-4 hover:shadow-md transition-shadow">
+          <div className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border-t-4 border-blue-900 border-x border-b border-slate-200 space-y-4 hover:shadow-md transition-shadow">
             <div className="w-12 h-12 rounded-xl bg-blue-100 text-blue-900 flex items-center justify-center">
               <ShieldCheck className="w-6 h-6" />
             </div>
@@ -229,7 +229,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate }) => {
             </h3>
             <p className="text-base text-slate-700 leading-relaxed font-medium">
               {isBengali 
-                ? 'শিক্ষা সহায়তার মাধ্যমে পশ্চিমবঙ্গের তপশিলি জাতি শুঁড়ি সমাজের ক্ষমতায়ন—যেখানে নারী উচ্চশিক্ষায় বিশেষ অগ্রাধিকার, ছাত্রাবাসের আবাসিক ব্যবস্থা করা হয় এবং শুধুমাত্র আমাদের সম্প্রদায়ের জন্য শিক্ষার উদ্দেশ্যে সামাজিক সহায়তা দেওয়া হয়।'
+                ? 'শিক্ষা সহায়তার মাধ্যমে পশ্চিমবঙ্গের তপশিলি জাতি শুঁড়ি সমাজের ক্ষমতায়ন—যেখানে নারী উচ্চশিক্ষায় বিশেষ অগ্রাধিকার দেওয়া হয়, ছাত্রাবাসের আবাসিক ব্যবস্থা রয়েছে এবং শুধুমাত্র আমাদের সম্প্রদায়ের জন্য শিক্ষার উদ্দেশ্যে সামাজিক সহায়তা প্রদান করা হয়।'
                 : 'To advance educational support for the Scheduled Caste Sunri community in West Bengal, highlighting a special priority for female higher education alongside residential hostel arrangements and community welfare.'}
             </p>
             <ul className="space-y-2.5 text-sm text-slate-600 pt-2">
@@ -249,7 +249,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate }) => {
           </div>
 
           {/* Vision Card */}
-          <div className="bg-white rounded-2xl p-8 shadow-sm border-t-4 border-orange-500 border-x border-b border-slate-200 space-y-4 hover:shadow-md transition-shadow">
+          <div className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border-t-4 border-orange-500 border-x border-b border-slate-200 space-y-4 hover:shadow-md transition-shadow">
             <div className="w-12 h-12 rounded-xl bg-orange-100 text-orange-600 flex items-center justify-center">
               <Sparkles className="w-6 h-6" />
             </div>
@@ -307,8 +307,8 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate }) => {
                 className="bg-white rounded-xl p-6 shadow-sm border border-slate-200 flex flex-col justify-between"
               >
                 <div className="space-y-3">
-                  <div className="flex items-center justify-between">
-                    <div className={`p-3 rounded-xl ${isBlue ? 'bg-blue-100 text-blue-900' : 'bg-orange-100 text-orange-600'}`}>
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <div className={`p-3 rounded-xl shrink-0 ${isBlue ? 'bg-blue-100 text-blue-900' : 'bg-orange-100 text-orange-600'}`}>
                       {activity.id === 'social-welfare' && <HeartHandshake className="w-6 h-6" />}
                       {activity.id === 'community-development' && <Building2 className="w-6 h-6" />}
                       {activity.id === 'cultural-preservation' && <Sparkles className="w-6 h-6" />}
@@ -330,9 +330,9 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate }) => {
 
                   <div className="pt-2 border-t border-slate-100 space-y-1.5">
                     {(isBengali && activity.bengaliHighlights ? activity.bengaliHighlights : activity.highlights).slice(0, 3).map((item, i) => (
-                      <div key={i} className="flex items-center gap-2 text-xs text-slate-500">
-                        <span className="w-1.5 h-1.5 rounded-full bg-orange-500 shrink-0"></span>
-                        <span className="truncate">{item}</span>
+                      <div key={i} className="flex items-start gap-2 text-xs text-slate-500 leading-snug">
+                        <span className="w-1.5 h-1.5 rounded-full bg-orange-500 shrink-0 mt-1.5"></span>
+                        <span>{item}</span>
                       </div>
                     ))}
                   </div>
@@ -345,28 +345,28 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate }) => {
 
       {/* 7. MEMBERSHIP CTA (Encourage visitors to join the organization) */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="bg-gradient-to-r from-blue-900 via-blue-800 to-blue-900 text-white rounded-3xl p-8 sm:p-12 shadow-xl border-2 border-orange-500 relative overflow-hidden">
+        <div className="bg-gradient-to-r from-blue-900 via-blue-800 to-blue-900 text-white rounded-3xl p-6 sm:p-10 lg:p-12 shadow-xl border-2 border-orange-500 relative overflow-hidden">
           <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-8 space-y-4">
               <span className="inline-block px-3 py-1 rounded-full bg-orange-500/20 text-orange-300 text-xs font-bold uppercase tracking-wider border border-orange-400/30">
-                {isBengali ? 'শুঁড়ি সমাজের ঐক্যে শামিল হন' : 'Unite With Sunri Samaj'}
+                {isBengali ? 'শুঁড়ি সমাজের ঐক্যে শামিল হোন' : 'Unite With Sunri Samaj'}
               </span>
               <h2 className="text-2xl sm:text-4xl font-serif-heading font-bold text-white leading-tight">
                 {isBengali
                   ? 'বঙ্গীয় সাহা সমিতির আজীবন সদস্যপদ গ্রহণ করুন'
                   : 'Join Bangiya Saha Samity as an Esteemed Life Member'}
               </h2>
-              <p className="text-blue-100 text-base leading-relaxed max-w-2xl">
+              <p className="text-blue-100 text-sm sm:text-base leading-relaxed max-w-2xl">
                 {isBengali
-                  ? 'আমাদের সংবিধানে কোনো মাসিক ফি নেই—কেবল এককালীন আজীবন সদস্যপদ তালিকাভুক্তি। সদস্যপদ সরাসরি আমাদের কেন্দ্রীয় কার্যালয় বা জেলা প্রতিনিধিদের মাধ্যমে প্রদান করা হয় (অনলাইনে সদস্যপদ প্রদান করা হয় না)।'
+                  ? 'আমাদের সংবিধানে কোনো মাসিক চাঁদা নেই—কেবল এককালীন আজীবন সদস্যপদের ব্যবস্থা রয়েছে। সদস্যপদ সরাসরি আমাদের কেন্দ্রীয় কার্যালয় বা জেলা প্রতিনিধিদের মাধ্যমে প্রদান করা হয় (অনলাইনে সদস্যপদ প্রদান করা হয় না)।'
                   : 'Our organization operates strictly under a Life Membership model with no recurring monthly subscriptions. Please note that membership is processed directly through our Central Office and district representatives (not online).'}
               </p>
               
-              <div className="flex flex-wrap gap-4 pt-2">
+              <div className="flex flex-col sm:flex-row sm:flex-wrap gap-3 sm:gap-4 pt-2">
                 <a
                   id="membership-cta-apply-btn"
                   href="tel:+919433041597"
-                  className="px-6 py-3.5 rounded-xl font-bold text-sm sm:text-base text-white bg-orange-600 hover:bg-orange-500 shadow-lg hover:shadow-xl transition-all flex items-center gap-2.5 active:scale-[0.98] border border-orange-400 group cursor-pointer"
+                  className="w-full sm:w-auto px-4 sm:px-6 py-3.5 rounded-xl font-bold text-sm sm:text-base text-white bg-orange-600 hover:bg-orange-500 shadow-lg hover:shadow-xl transition-all flex items-center justify-center gap-2.5 active:scale-[0.98] border border-orange-400 group cursor-pointer text-center"
                 >
                   <Phone className="w-4 h-4 text-white group-hover:scale-110 transition-transform shrink-0" />
                   <span>{isBengali ? 'কল করুন: ০৩৩-২২২৭১৫৯৯ / ৯৪৩৩০৪১৫৯৭' : 'Call: 033-22271599 / 9433041597'}</span>
@@ -378,15 +378,15 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate }) => {
                     e.preventDefault();
                     onNavigate('contact');
                   }}
-                  className="px-5 py-3.5 rounded-xl font-semibold text-sm sm:text-base text-blue-100 hover:text-white border border-white/30 hover:border-white transition-colors flex items-center gap-2"
+                  className="w-full sm:w-auto px-5 py-3.5 rounded-xl font-semibold text-sm sm:text-base text-blue-100 hover:text-white border border-white/30 hover:border-white transition-colors flex items-center justify-center gap-2"
                 >
                   <span>{isBengali ? 'কার্যালয়ে যোগাযোগ' : 'Contact Office'}</span>
-                  <ArrowRight className="w-4 h-4" />
+                  <ArrowRight className="w-4 h-4 shrink-0" />
                 </a>
               </div>
             </div>
 
-            <div className="lg:col-span-4 bg-white/10 backdrop-blur-md rounded-2xl p-6 border border-white/20 space-y-3">
+            <div className="lg:col-span-4 bg-white/10 backdrop-blur-md rounded-2xl p-5 sm:p-6 border border-white/20 space-y-3">
               <h3 className="text-sm font-bold text-amber-300 uppercase tracking-wider">
                 {isBengali ? 'আজীবন সদস্যপদের বিশেষ দিক' : 'Life Membership Highlights'}
               </h3>
@@ -397,7 +397,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate }) => {
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-orange-400 shrink-0 mt-0.5" />
-                  <span>{isBengali ? 'বার্ষিক সম্মেলন ও ভোটাধিকারে সক্রিয় অংশগ্রহণ' : 'Direct voting and deliberative participation in General Meetings'}</span>
+                  <span>{isBengali ? 'সাধারণ সভায় ভোটাধিকার ও আলোচনায় সক্রিয় অংশগ্রহণ' : 'Direct voting and deliberative participation in General Meetings'}</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-orange-400 shrink-0 mt-0.5" />

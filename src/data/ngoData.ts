@@ -29,7 +29,7 @@ export const NGO_DETAILS = {
     address: '৫২বি, ইন্ডিয়ান মিরর স্ট্রিট, কলকাতা – ৭০০০১৩',
     landmark: '(জি.ডি. হাসপাতালের বিপরীতে), তালতলা — কেন্দ্রীয় কার্যালয়, ছাত্রাবাস ও অতিথি কক্ষ',
     regdNo: 'পূর্বতন রেজি. নং ০৪৫২২ (১৯৩৬–৩৭) • নতুন রেজি. নং SO969057',
-    phone: '033-22271599 / 9433041597 (M)',
+    phone: '০৩৩-২২২৭১৫৯৯ / ৯৪৩৩০৪১৫৯৭ (মোবাইল)',
     email: 'bangiyasahasamity1@gmail.com',
     visitingHours: 'সোম - শনি: সকাল ১০:০০ - সন্ধ্যা ৭:০০ | রবি: সকাল ১১:০০ - বিকাল ৪:০০',
   },
@@ -40,7 +40,7 @@ export const NGO_DETAILS = {
   },
   bengaliRegisteredSite: {
     templeName: 'মা জগৎ জননী মন্দির',
-    address: '৭৭, মানিকতলা স্ট্রিট, কলকাতা – ৭০০০১৬ (সিমলা)',
+    address: '৭৭, মানিকতলা স্ট্রিট, কলকাতা – ৭০০০০৬ (সিমলা)',
     historicalSignificance: '১৯৩৪ সালে যে পবিত্র স্থানে সমাজের বিশিষ্ট ব্যক্তিবর্গ সমিতি প্রতিষ্ঠা করেছিলেন।',
   },
   membershipPolicy: 'Life Membership Enrolment (No recurring monthly subscriptions) & Voluntary Contributions',
@@ -62,7 +62,7 @@ export const HISTORICAL_MILESTONES = [
     title: 'Founding at 77 Maniktala St & 1935 Government of India Act',
     bengaliTitle: '৭৭ মানিকতলা স্ট্রিটে শুভ প্রতিষ্ঠা ও ১৯৩৫ সালের ভারত শাসন আইন',
     location: '77, Maniktala Street, Kolkata – 700006 (Simla)',
-    bengaliLocation: '৭৭, মানিকতলা স্ট্রিট, কলকাতা – ৭০০০১৬ (সিমলা)',
+    bengaliLocation: '৭৭, মানিকতলা স্ট্রিট, কলকাতা – ৭০০০০৬ (সিমলা)',
     description: 'Under the Government of India Act of 1935 enacted by the British administration, the economically and socially backward Sunri community was designated as a "Scheduled Caste" due to official government notifications citing occupational segregation, alongside large numbers of impoverished laborers and agricultural workers. Under these circumstances, philanthropic and eminent individuals established Bangiya Saha Samity (Sunri Samaj) in 1934 at 77, Maniktala Street (Simla) in Maa Jagat Janani Temple, making residential arrangements for rural students pursuing higher education.',
     bengaliDescription: 'ব্রিটিশ প্রশাসনের ১৯৩৫ সালের ভারত শাসন আইনের অধীনে শুঁড়ি সমাজকে "তপশিলি জাতি" (Scheduled Caste) হিসেবে চিহ্নিত করা হয়। এই পরিস্থিতিতে সমাজের দানশীল ও প্রখ্যাত ব্যক্তিদের উদ্যোগে ১৯৩৪ সালে কলকাতার ৭৭, মানিকতলা স্ট্রিটে (সিমলা) মা জগৎ জননী মন্দিরে বঙ্গীয় সাহা সমিতি (শুঁড়ি সমাজ) প্রতিষ্ঠিত হয় এবং গ্রামীণ ছাত্রদের উচ্চশিক্ষার জন্য আবাসিক ব্যবস্থা করা হয়।',
     badge: 'Foundation Era',
@@ -75,7 +75,7 @@ export const HISTORICAL_MILESTONES = [
     location: 'Kolkata, West Bengal',
     bengaliLocation: 'কলকাতা, পশ্চিমবঙ্গ',
     description: 'The society was formally incorporated and registered under the Societies Registration Act as Bangiya Saha Samity (Sunri Samaj) under Registration No. 04522 of 1936–37 with its 5 sacred objectives. The Samity now holds New Registration No. SO969057.',
-    bengaliDescription: 'সোসাইটি রেজিস্ট্রেশন অ্যাক্টের অধীনে ০৪৫২২ অব ১৯৩৬-৩৭ নম্বরে বঙ্গীয় সাহা সমিতি (শুঁড়ি সমাজ) বিধিবদ্ধভাবে নিবন্ধিত হয় এবং তার ৫টি সাংবিধানিক উদ্দেশ্য গৃহীত হয়। বর্তমানে সমিতির নতুন রেজিস্ট্রেশন নং SO969057।',
+    bengaliDescription: 'সোসাইটি রেজিস্ট্রেশন অ্যাক্টের অধীনে ০৪৫২২ (১৯৩৬–৩৭) নম্বরে বঙ্গীয় সাহা সমিতি (শুঁড়ি সমাজ) বিধিবদ্ধভাবে নিবন্ধিত হয় এবং তার ৫টি সাংবিধানিক উদ্দেশ্য গৃহীত হয়। বর্তমানে সমিতির নতুন রেজিস্ট্রেশন নং SO969057।',
     badge: 'Official Registration',
     bengaliBadge: 'বিধিবদ্ধ নিবন্ধন (১৯৩৬-৩৭)'
   },
@@ -84,7 +84,7 @@ export const HISTORICAL_MILESTONES = [
     title: 'Dr. Ambedkar Constitutional Inclusion & 52B Indian Mirror St Purchase',
     bengaliTitle: 'ড. আম্বেদকর কর্তৃক সংবিধানে অন্তর্ভুক্তি ও ৫২বি ইন্ডিয়ান মিরর স্ট্রিট ক্রয়',
     location: 'Constitution of India & 52B Indian Mirror St, Kol-13',
-    bengaliLocation: 'ভারতের সংবিধান ও ৫২বি ইন্ডিয়ান মিরর স্ট্রিট, কোল-১৩',
+    bengaliLocation: 'ভারতের সংবিধান ও ৫২বি ইন্ডিয়ান মিরর স্ট্রিট, কলকাতা–১৩',
     description: 'In 1950, the chief architect of the Indian Constitution, Babasaheb Dr. B. R. Ambedkar, reaffirmed our inclusion in the Scheduled Caste list. Later in 1956, our classification was listed as "Sunri (Excluding Saha)". In 1956, with financial assistance from well-wishers and community families, our Central Office was initially established as a single-storey building at 52B, Indian Mirror Street, Kolkata – 700013 (Opposite G.D. Hospital, Taltala). Over the years, it was gradually expanded and developed into a four-storey building, providing hostel accommodation for 32 boys and 20 girls (with a dedicated female wing introduced in 2018) alongside a Guest Room facility for community members.',
     bengaliDescription: '১৯৫০ সালে ভারতীয় সংবিধানের প্রধান রূপকার বাবাসাহেব ড. বি. আর. আম্বেদকর শুঁড়ি সম্প্রদায়কে তপশিলি জাতি তালিকায় অন্তর্ভুক্ত করেন। ১৯৫৬ সালে সংশোধনের পর শ্রেণিবিন্যাস হয় "Sunri (Excluding Saha)"। ১৯৫৬ সালে সমাজের সদস্যদের আর্থিক সহায়তায় ৫২বি, ইন্ডিয়ান মিরর স্ট্রিটে (জি.ডি. হাসপাতালের বিপরীতে, তালতলা) আমাদের কেন্দ্রীয় কার্যালয় প্রাথমিকভাবে একতলা ভবন হিসেবে প্রতিষ্ঠিত হয়। সময়ের সাথে সাথে এটি ক্রমশ সম্প্রসারিত ও উন্নত হয়ে চারতলা ভবনে পরিণত হয়, যেখানে ৩২ জন ছাত্র ও ২০ জন ছাত্রীর জন্য ছাত্রাবাসের আবাসন ব্যবস্থা (২০১৮ সালে পৃথক ছাত্রী শাখা চালু হয়) এবং সমাজের সদস্যদের জন্য অতিথি কক্ষের (Guest Room) সুবিধা রয়েছে।',
     badge: 'Ambedkar & Central Office',
@@ -325,7 +325,7 @@ export const KEY_ACTIVITIES = [
   {
     id: 'social-welfare',
     title: 'Social Welfare',
-    bengaliTitle: 'সমাজ কল্যাণ ও নিঃস্ব সেবা',
+    bengaliTitle: 'সমাজকল্যাণ ও দুস্থ সেবা',
     category: 'Social Welfare',
     description: 'Extending distress charities, emergency medical relief, and direct sustenance to destitute widows, elderly citizens, and impoverished families of the Sunri community.',
     bengaliDescription: 'সমাজের চরম দরিদ্র, বৃদ্ধ, বিধবা ও বিপন্ন পরিবারবর্গকে সরাসরি আর্থিক অনুদান, আপৎকালীন চিকিৎসা সহায়তা এবং সামাজিক সুরক্ষা প্রদান।',
@@ -333,7 +333,7 @@ export const KEY_ACTIVITIES = [
     highlights: ['Medical emergency relief funds', 'Support for destitute widows and elderly', 'Disaster & crisis interventions', 'Helpline assistance'],
     bengaliHighlights: ['আপৎকালীন চিকিৎসা ত্রাণ তহবিল', 'দুস্থ বিধবা ও প্রবীণদের সহায়তা', 'সংকটকালীন ও দুর্যোগে পাশে দাঁড়ানো', 'জরুরি সহায়তা হেল্পলাইন'],
     badge: 'Benevolence',
-    bengaliBadge: 'নিঃস্ব সেবা'
+    bengaliBadge: 'দুস্থ সেবা'
   },
   {
     id: 'community-development',
@@ -403,21 +403,21 @@ export const ADVISORY_BOARD_MEMBERS = [
     bengaliRole: 'সভানেত্রী (উপদেষ্টা মণ্ডলী)',
     tier: 'Advisory' as const,
     bio: 'Respected patron and former Member of the Legislative Assembly (Ex. M.L.A), providing veteran guidance, civic advocacy, and moral leadership to Bangiya Saha Samity.',
-    bengaliBio: 'বিশিষ্ট সমাজহিতৈষী ও পশ্চিমবঙ্গ বিধানসভার প্রাক্তন বিধায়িকা; উপদেষ্টা মণ্ডলীর সভানেত্রী হিসেবে বঙ্গীয় সাহা সমিতির সার্বিক দিকনির্দেশনা ও সমাজের অগ্রগতিতে অভিভাবকের ভূমিকা পালন করছেন।',
+    bengaliBio: 'বিশিষ্ট সমাজহিতৈষী ও পশ্চিমবঙ্গ বিধানসভার প্রাক্তন বিধায়ক; উপদেষ্টা মণ্ডলীর সভানেত্রী হিসেবে বঙ্গীয় সাহা সমিতির সার্বিক দিকনির্দেশনা ও সমাজের অগ্রগতিতে অভিভাবকের ভূমিকা পালন করছেন।',
     contactNote: 'Advisory Board, Bangiya Saha Samity',
     imageUrl: '/Namita-Saha.jpg'
   },
   {
     id: 'adv-chief',
-    name: 'Krishna Kanta Saha (Kesto Da)',
+    name: 'Krishna Kanta Saha',
     designation: 'Senior Community Elder',
     role: 'Chief Advisor',
-    bengaliName: 'কৃষ্ণ কান্ত সাহা (কেষ্ট দা)',
+    bengaliName: 'কৃষ্ণ কান্ত সাহা',
     bengaliDesignation: 'বরিষ্ঠ সমাজ অভিভাবক',
     bengaliRole: 'প্রধান উপদেষ্টা',
     tier: 'Advisory' as const,
-    bio: 'Affectionately known across the community as "Kesto Da", serving as Chief Advisor with decades of dedication to community harmony, student welfare, and cultural preservation.',
-    bengaliBio: 'সমগ্র সমাজে বিশিষ্ট অভিভাবক "কেষ্ট দা" নামে পরিচিত প্রধান উপদেষ্টা; দীর্ঘদিন ধরে সমাজের ঐক্য, ছাত্রকল্যাণ ও অধিকার রক্ষায় নিরলস ভূমিকা পালন করছেন।',
+    bio: 'Serving as Chief Advisor with decades of dedication to community harmony, student welfare, and cultural preservation.',
+    bengaliBio: 'সমাজের বিশিষ্ট অভিভাবক ও প্রধান উপদেষ্টা; দীর্ঘদিন ধরে সমাজের ঐক্য, ছাত্রকল্যাণ ও অধিকার রক্ষায় নিরলস ভূমিকা পালন করছেন।',
     contactNote: 'Advisory Board, Bangiya Saha Samity',
     imageUrl: DEFAULT_MEMBER_AVATAR
   }
@@ -594,7 +594,7 @@ export const VICE_PRESIDENTS_LIST = [
 ];
 
 export const EXECUTIVE_COMMITTEE_LIST = [
-  { slNo: 1, name: 'Dr. Pradip Kumar Mullick', bengaliName: 'ডাঃ প্রদীপ কুমার মল্লিক', portfolio: 'Healthcare & Medical Aid Cell', bengaliPortfolio: 'স্বাস্থ্য ও চিকিৎসা সহায়তা সেল' },
+  { slNo: 1, name: 'Dr. Pradip Kumar Mullick', bengaliName: 'ডা. প্রদীপ কুমার মল্লিক', portfolio: 'Healthcare & Medical Aid Cell', bengaliPortfolio: 'স্বাস্থ্য ও চিকিৎসা সহায়তা সেল' },
   { slNo: 2, name: 'Rajendra Kr. Saha', bengaliName: 'রাজেন্দ্র কুমার সাহা', portfolio: 'Hostel Maintenance & Infrastructure', bengaliPortfolio: 'ছাত্রাবাস সংস্কার ও পরিকাঠামো' },
   { slNo: 3, name: 'Amal Mullick', bengaliName: 'অমল মল্লিক', portfolio: 'General Administration & Secretariat', bengaliPortfolio: 'সাধারণ প্রশাসন ও সচিবালয়' },
   { slNo: 4, name: 'Amal Saha', bengaliName: 'অমল সাহা', portfolio: 'Community Welfare & Relief', bengaliPortfolio: 'সমাজকল্যাণ ও দুস্থ সাহায্য' },
@@ -622,7 +622,7 @@ export const LEADERSHIP_MEMBERS = [
     bengaliRole: 'সভানেত্রী, উপদেষ্টা মণ্ডলী (প্রাক্তন বিধায়ক)',
     tier: 'Advisory' as const,
     bio: 'Distinguished Chairperson of the Advisory Board and former Member of the Legislative Assembly (Ex. M.L.A), providing veteran guidance, legislative perspective, and moral leadership to Bangiya Saha Samity.',
-    bengaliBio: 'উপদেষ্টা মণ্ডলীর সভানেত্রী ও প্রাক্তন বিধায়িকা; বঙ্গীয় সাহা সমিতির সার্বিক দিকনির্দেশনা ও সমাজের অগ্রগতিতে অভিভাবক হিসেবে পথ প্রদর্শন করছেন।',
+    bengaliBio: 'উপদেষ্টা মণ্ডলীর সভানেত্রী ও প্রাক্তন বিধায়ক; বঙ্গীয় সাহা সমিতির সার্বিক দিকনির্দেশনা ও সমাজের অগ্রগতিতে অভিভাবক হিসেবে পথ প্রদর্শন করছেন।',
     contactNote: 'Advisory Board, Bangiya Saha Samity',
     imageUrl: '/Namita-Saha.jpg'
   },
@@ -633,8 +633,8 @@ export const LEADERSHIP_MEMBERS = [
     role: 'Chief Advisor',
     bengaliRole: 'প্রধান উপদেষ্টা',
     tier: 'Advisory' as const,
-    bio: 'Affectionately known across the community as "Kesto Da", serving as Chief Advisor with decades of selfless service for community unity, student hostel support, and social welfare.',
-    bengaliBio: 'সমগ্র সমাজে বিশিষ্ট অভিভাবক "কেষ্ট দা" নামে পরিচিত প্রধান উপদেষ্টা; দীর্ঘদিন ধরে সমাজের ঐক্য, ছাত্রকল্যাণ ও অধিকার রক্ষায় নিরলস ভূমিকা পালন করছেন।',
+    bio: 'Serving as Chief Advisor with decades of selfless service for community unity, student hostel support, and social welfare.',
+    bengaliBio: 'সমাজের বিশিষ্ট অভিভাবক ও প্রধান উপদেষ্টা; দীর্ঘদিন ধরে সমাজের ঐক্য, ছাত্রকল্যাণ ও অধিকার রক্ষায় নিরলস ভূমিকা পালন করছেন।',
     contactNote: 'Advisory Board, Bangiya Saha Samity',
     imageUrl: '/assets/aistudio/Krishna_Kant_eb02b819.png',
     imagePosition: '50% 15%'
@@ -839,12 +839,12 @@ export const LEADERSHIP_MEMBERS = [
   {
     id: 'cm-pradip-mullick',
     name: 'Dr. Pradip Kumar Mullick',
-    bengaliName: 'ডাঃ প্রদীপ কুমার মল্লিক',
+    bengaliName: 'ডা. প্রদীপ কুমার মল্লিক',
     role: 'Executive Member (Medical Cell)',
     bengaliRole: 'কার্যনির্বাহী সদস্য (স্বাস্থ্য সেল)',
     tier: 'Committee' as const,
     bio: 'Executive committee member guiding community healthcare assistance, medical camps, and hostel student wellness.',
-    bengaliBio: 'কার্যনির্বাহী সদস্য ও চিকিৎসক; গ্রামীণ শিক্ষার্থীদের স্বাস্থ্যসেবা ও সমাজের দুঃস্থ মানুষের চিকিৎসা সহায়তায় অগ্রণী।',
+    bengaliBio: 'কার্যনির্বাহী সদস্য ও চিকিৎসক; গ্রামীণ শিক্ষার্থীদের স্বাস্থ্যসেবা ও সমাজের দুস্থ মানুষের চিকিৎসা সহায়তায় অগ্রণী।',
     contactNote: 'Healthcare & Medical Aid Desk',
     imageUrl: DEFAULT_MEMBER_AVATAR
   },
@@ -897,8 +897,8 @@ export const ORGANIZATIONAL_HIERARCHY = [
   {
     level: 'Tier 1: Advisory Board',
     bengaliLevel: 'প্রথম স্তর: উপদেষ্টা মণ্ডলী (Advisory Board)',
-    desc: 'Led by Chairperson Mrs. Namita Saha (Ex. M.L.A) & Chief Advisor Krishna Kanta Saha (Kesto Da), providing supreme guiding principles, legislative counsel, and moral stewardship.',
-    bengaliDesc: 'সভানেত্রী শ্রীমতী নমিতা সাহা (প্রাক্তন বিধায়ক) ও প্রধান উপদেষ্টা কৃষ্ণ কান্ত সাহা (কেষ্ট দা)-র নেতৃত্বে নীতি নির্ধারণ, সাংবিধানিক পথপ্রদর্শন ও অভিভাবকত্ব।'
+    desc: 'Led by Chairperson Mrs. Namita Saha (Ex. M.L.A) & Chief Advisor Krishna Kanta Saha, providing supreme guiding principles, legislative counsel, and moral stewardship.',
+    bengaliDesc: 'সভানেত্রী শ্রীমতী নমিতা সাহা (প্রাক্তন বিধায়ক) ও প্রধান উপদেষ্টা কৃষ্ণ কান্ত সাহার নেতৃত্বে নীতি নির্ধারণ, সাংবিধানিক পথপ্রদর্শন ও অভিভাবকত্ব।'
   },
   {
     level: 'Tier 2: Apex Office Bearers (Central Administration)',
@@ -916,7 +916,7 @@ export const ORGANIZATIONAL_HIERARCHY = [
     level: 'Tier 4: General Executive Committee (16 Members)',
     bengaliLevel: 'চতুর্থ স্তর: কার্যনির্বাহী পরিষদ (১৬ জন সদস্য)',
     desc: '16 elected Executive Committee members representing districts across West Bengal (Bankura, Burdwan-E, Howrah, North 24 Parganas, Kolkata) managing healthcare, hostel, Guest Room, Social Help for Educational Purpose (Only for Our Community), and legal desks.',
-    bengaliDesc: 'পশ্চিমবঙ্গের বিভিন্ন জেলার ১৬ জন নির্বাচিত সদস্য—যাঁরা ছাত্রাবাস, অতিথি কক্ষ, শিক্ষার উদ্দেশ্যে সামাজিক সহায়তা (শুধুমাত্র আমাদের সম্প্রদায়ের জন্য), স্বাস্থ্য সহায়তা ও আইনি সেল পরিচালনায় প্রত্যক্ষ দায়িত্ব পালন করেন।'
+    bengaliDesc: 'পশ্চিমবঙ্গের বিভিন্ন জেলার ১৬ জন নির্বাচিত সদস্য—যাঁরা ছাত্রাবাস, অতিথি কক্ষ, শিক্ষার উদ্দেশ্যে সামাজিক সহায়তা (কেবল আমাদের সম্প্রদায়ের জন্য), স্বাস্থ্য সহায়তা ও আইনি সেল পরিচালনায় প্রত্যক্ষ দায়িত্ব পালন করেন।'
   },
   {
     level: 'Tier 5: District Liaison Councils & Life Members',
@@ -969,7 +969,7 @@ export const CULTURAL_HERITAGE_ITEMS = [
     ],
     bengaliDetails: [
       '১৯৫০ সালের সংবিধান আদেশে তপশিলি জাতির স্বীকৃতি',
-      '১৯৫৬ সালে রাজ্য পুনর্গঠনের পর শ্রেণীবিভাগ সংরক্ষণ',
+      '১৯৫৬ সালে রাজ্য পুনর্গঠনের পর শ্রেণিবিভাগ সংরক্ষণ',
       '১৯৫৬ সালে সদস্যদের সহযোগিতায় ৫২বি ইন্ডিয়ান মিরর স্ট্রিটে প্রাথমিকভাবে একতলা ভবন হিসেবে কেন্দ্রীয় কার্যালয় প্রতিষ্ঠা',
       'সময়ের সাথে সাথে ক্রমশ সম্প্রসারণ ও উন্নয়নের মাধ্যমে চারতলা ভবনে রূপান্তর'
     ],
@@ -1006,7 +1006,7 @@ export const CULTURAL_HERITAGE_ITEMS = [
     era: 'Living Tradition',
     bengaliEra: 'জীবন্ত ঐতিহ্য',
     summary: 'Celebration of sacred community observances centered around Maa Jagat Janani, Saraswati Puja, and Ambedkar Jayanti.',
-    bengaliSummary: 'মা জগৎ জননী ও জগদ্ধাত্রী পূজা, সরস্বতী পূজা, আম্বেদকর জয়ন্তী ও পহেলা বৈশাখ উদযাপন।',
+    bengaliSummary: 'মা জগৎ জননী ও জগদ্ধাত্রী পূজা, সরস্বতী পূজা, আম্বেদকর জয়ন্তী ও পয়লা বৈশাখ উদযাপন।',
     culturalSignificance: 'Strengthens community fraternity and cultural identity across generations.',
     bengaliCulturalSignificance: 'প্রজন্মের পর প্রজন্ম ধরে পারস্পরিক সৌহার্দ্য ও সাংস্কৃতিক ঐক্য অক্ষুণ্ণ রাখে।',
     details: [
@@ -1019,7 +1019,7 @@ export const CULTURAL_HERITAGE_ITEMS = [
       '৭৭ মানিকতলা স্ট্রিটের মা জগৎ জননী মন্দিরে ঐতিহ্যবাহী পূজা',
       'ছাত্রাবাসের আবাসিক শিক্ষার্থীদের পরিচালনায় সরস্বতী পূজা',
       'বাবাসাহেব আম্বেদকর জয়ন্তী ও সংবিধান সচেতনতা দিবস পালন',
-      'পহেলা বৈশাখ ও মিলনমেলা উৎসব'
+      'পয়লা বৈশাখ ও মিলনমেলা উৎসব'
     ],
     imageUrl: '/assets/aistudio/image_73b9eea9.png'
   }
@@ -1035,7 +1035,7 @@ export const UPCOMING_EVENTS = [
     time: '10:30 AM – 5:00 PM',
     bengaliTime: 'সকাল ১০:৩০ – বিকাল ৫:০০',
     venue: 'Vivekananda Society Hall, 151 Vivekananda Rd, Kolkata – 700006',
-    bengaliVenue: 'বিবেকানন্দ সোসাইটি হল, ১৫১ বিবেকানন্দ রোড, কলকাতা – ৭০০০১৬',
+    bengaliVenue: 'বিবেকানন্দ সোসাইটি হল, ১৫১ বিবেকানন্দ রোড, কলকাতা – ৭০০০০৬',
     category: 'Upcoming' as const,
     description: 'Special plenary session of the Sunri community to review student hostel development, district outreach, and ongoing constitutional representations in New Delhi.',
     bengaliDescription: 'ছাত্রাবাস উন্নয়ন, জেলা শাখা সম্প্রসারণ ও নয়া দিল্লিতে সাংবিধানিক অধিকার বিষয়ে শুঁড়ি সমাজের বিশেষ সম্মেলন।',
@@ -1085,7 +1085,7 @@ export const PAST_EVENTS = [
     date: 'March 24, 2019',
     bengaliDate: '২৪ মার্চ ২০১৯',
     venue: '151 Vivekananda Road, Kolkata – 700006',
-    bengaliVenue: '১৫১ বিবেকানন্দ রোড, কলকাতা – ৭০০০১৬',
+    bengaliVenue: '১৫১ বিবেকানন্দ রোড, কলকাতা – ৭০০০০৬',
     category: 'Past' as const,
     description: 'Grand assembly convened by the Executive Committee, celebrating the hostel accommodation facility for 32 boys & 20 girls, community welfare schemes, and social advocacy for community welfare.',
     bengaliDescription: 'কার্যনির্বাহী সমিতির উদ্যোগে আয়োজিত ঐতিহাসিক মহাসম্মেলন, যেখানে ৩২ জন ছাত্র ও ২০ জন ছাত্রীর জন্য ছাত্রাবাস আবাসন সুবিধা সম্প্রসারণ ও রাজ্যজুড়ে সামাজিক কল্যাণমূলক উদ্যোগের ঘোষণা হয়।'
@@ -1183,7 +1183,7 @@ export const LATEST_NEWS_UPDATES = [
     category: 'Newsletter' as const,
     bengaliCategory: 'বুলেটিন',
     summary: 'Featuring articles on Sunri community history, constitutional reservation jurisprudence, and student academic honors.',
-    bengaliSummary: 'শুঁড়ি সমাজের ইতিহাস, আইনগত অধিকার ও কৃতি শিক্ষার্থীদের সাফল্যের বিবরণ সম্বলিত নতুন সংখ্যা প্রকাশিত।',
+    bengaliSummary: 'শুঁড়ি সমাজের ইতিহাস, আইনগত অধিকার ও কৃতী শিক্ষার্থীদের সাফল্যের বিবরণ সম্বলিত নতুন সংখ্যা প্রকাশিত।',
     content: 'Available for digital download or collection from the library room at our Central Office, 52B Indian Mirror Street, Kolkata – 700013.',
     bengaliContent: 'কেন্দ্রীয় কার্যালয়ের পাঠাগার থেকে সরাসরি অথবা অনলাইনে পিডিএফ আকারে সংগ্রহের সুব্যবস্থা রয়েছে।',
     author: 'Editorial Board',
@@ -1223,7 +1223,7 @@ export const GALLERY_ITEMS = [
     date: 'Founded 1934 (Regd. 1936–37)',
     bengaliDate: 'প্রতিষ্ঠা ১৯৩৪ (নিবন্ধন ১৯৩৬-৩৭)',
     location: '77, Maniktala Street, Kolkata – 700006 (Simla)',
-    bengaliLocation: '৭৭, মানিকতলা স্ট্রিট, কলকাতা – ৭০০০১৬ (সিমলা)'
+    bengaliLocation: '৭৭, মানিকতলা স্ট্রিট, কলকাতা – ৭০০০০৬ (সিমলা)'
   },
   {
     id: 'gal-3',
@@ -1233,7 +1233,7 @@ export const GALLERY_ITEMS = [
     bengaliCategory: 'সমাজ কর্মকাণ্ড',
     imageUrl: 'https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=800&q=80',
     description: 'Community members from across 23 districts gathering to celebrate unity, student awards, and civic progress.',
-    bengaliDescription: 'পশ্চিমবঙ্গের বিভিন্ন জেলা থেকে সমবেত সদস্যদের নিয়ে মহা সম্মেলন ও ছাত্র সংবর্ধনা।',
+    bengaliDescription: 'পশ্চিমবঙ্গের বিভিন্ন জেলা থেকে সমবেত সদস্যদের নিয়ে মহাসম্মেলন ও ছাত্র সংবর্ধনা।',
     date: 'March 24, 2019 & Annual Assemblies',
     bengaliDate: '২৪ মার্চ ২০১৯ ও বার্ষিক সমাবেশ',
     location: 'Vivekananda Society Hall, Kolkata',
@@ -1380,7 +1380,7 @@ export const NEWSLETTER_ARCHIVE = [
     title: 'Hostel Students Academic Excellence & Rural Outreach',
     bengaliTitle: 'ছাত্রাবাসের শিক্ষার্থীদের সাফল্য ও গ্রামীণ সংহতি',
     description: 'Profiles of Sunri civil service exam qualifiers and state university rank holders residing at 52B.',
-    bengaliDescription: '৫২বি ভবনে থাকা কৃতি শিক্ষার্থীদের সরকারি চাকুরির সাফল্য ও অনুপ্রেরণামূলক কাহিনী।',
+    bengaliDescription: '৫২বি ভবনে থাকা কৃতী শিক্ষার্থীদের সরকারি চাকরির সাফল্য ও অনুপ্রেরণামূলক কাহিনি।',
     pages: '28 Pages',
     bengaliPages: '২৮ পৃষ্ঠা',
     pdfUrl: '#'

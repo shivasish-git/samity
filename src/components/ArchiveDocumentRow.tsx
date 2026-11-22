@@ -23,6 +23,9 @@ export const ArchiveDocumentRow: React.FC<ArchiveDocumentRowProps> = ({
   const page = doc.pages[activePage] || doc.pages[0];
   const hasMultiplePages = doc.pages.length > 1;
 
+  const toBnDigits = (v: string | number) =>
+    String(v).replace(/\d/g, (d) => ['০', '১', '২', '৩', '৪', '৫', '৬', '৭', '৮', '৯'][Number(d)]);
+
   const formattedFigure = String(figureNumber).padStart(2, '0');
 
   return (
@@ -48,7 +51,7 @@ export const ArchiveDocumentRow: React.FC<ArchiveDocumentRowProps> = ({
                 : `View full document: ${doc.title}`
             }
           >
-            <div className="w-full min-h-[300px] sm:min-h-[380px] max-h-[500px] flex items-center justify-center p-2.5 sm:p-4">
+            <div className="w-full min-h-[220px] sm:min-h-[360px] max-h-[500px] flex items-center justify-center p-2.5 sm:p-4">
               {!imageFailed ? (
                 <img
                   src={page.src}
@@ -79,7 +82,7 @@ export const ArchiveDocumentRow: React.FC<ArchiveDocumentRowProps> = ({
             <div className="flex items-center justify-between px-3.5 py-2.5 border-t border-slate-200 bg-white/95 text-xs text-slate-600">
               <span className="font-serif-heading italic text-slate-500 truncate pr-3">
                 {isBengali
-                  ? `চিত্র ${formattedFigure} · ${page.bengaliPageLabel}`
+                  ? `চিত্র ${toBnDigits(formattedFigure)} · ${page.bengaliPageLabel}`
                   : `Fig. ${formattedFigure} · ${page.pageLabel}`}
               </span>
               <span className="inline-flex items-center gap-1.5 font-semibold text-blue-900 group-hover:text-orange-600 transition-colors whitespace-nowrap shrink-0">
@@ -111,7 +114,7 @@ export const ArchiveDocumentRow: React.FC<ArchiveDocumentRowProps> = ({
                           : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
                       }`}
                     >
-                      {isBengali ? `পৃষ্ঠা ${idx + 1}` : `Page ${idx + 1}`}
+                      {isBengali ? `পৃষ্ঠা ${toBnDigits(idx + 1)}` : `Page ${idx + 1}`}
                     </button>
                   );
                 })}
@@ -163,7 +166,7 @@ export const ArchiveDocumentRow: React.FC<ArchiveDocumentRowProps> = ({
             <>
               <span className="text-slate-300" aria-hidden="true">·</span>
               <span className="text-slate-500 font-medium tabular-nums">
-                {isBengali ? `${doc.pages.length} পৃষ্ঠা` : `${doc.pages.length} Pages`}
+                {isBengali ? `${toBnDigits(doc.pages.length)} পৃষ্ঠা` : `${doc.pages.length} Pages`}
               </span>
             </>
           )}
@@ -217,11 +220,11 @@ export const ArchiveDocumentRow: React.FC<ArchiveDocumentRowProps> = ({
         )}
 
         {/* Interactive Actions */}
-        <div className="flex flex-wrap items-center gap-3 pt-1">
+        <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 pt-1">
           <button
             type="button"
             onClick={() => onOpenViewer(doc, activePage)}
-            className="inline-flex items-center justify-center gap-2 px-5 py-2.5 min-h-[44px] rounded-lg bg-blue-950 text-white hover:bg-blue-900 text-sm font-medium transition-colors whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-900"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-2.5 min-h-[44px] rounded-lg bg-blue-950 text-white hover:bg-blue-900 text-sm font-medium transition-colors whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-900"
           >
             <Maximize2 className="w-4 h-4 shrink-0" aria-hidden="true" />
             <span>{isBengali ? 'সম্পূর্ণ নথি দেখুন' : 'View Full Document'}</span>
@@ -230,13 +233,13 @@ export const ArchiveDocumentRow: React.FC<ArchiveDocumentRowProps> = ({
           <a
             href={page.src}
             download={page.downloadName}
-            className="inline-flex items-center justify-center gap-2 px-5 py-2.5 min-h-[44px] rounded-lg border border-slate-300 bg-white text-blue-950 hover:border-orange-500 hover:text-orange-600 text-sm font-medium transition-colors whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-900"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-2.5 min-h-[44px] rounded-lg border border-slate-300 bg-white text-blue-950 hover:border-orange-500 hover:text-orange-600 text-sm font-medium transition-colors whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-900"
           >
             <Download className="w-4 h-4 shrink-0" aria-hidden="true" />
             <span>
               {hasMultiplePages
                 ? isBengali
-                  ? `পৃষ্ঠা ${activePage + 1} ডাউনলোড`
+                  ? `পৃষ্ঠা ${toBnDigits(activePage + 1)} ডাউনলোড`
                   : `Download Page ${activePage + 1}`
                 : isBengali
                 ? 'মূল কপি ডাউনলোড'
