@@ -607,7 +607,7 @@ export const EXECUTIVE_COMMITTEE_LIST = [
   { slNo: 11, name: 'Gopal Saha', bengaliName: 'গোপাল সাহা', portfolio: 'Life Membership Verification', bengaliPortfolio: 'আজীবন সদস্যপদ যাচাই' },
   { slNo: 12, name: 'Pijus Kanti Saha', district: '24 Pgs-N', bengaliName: 'পীযূষ কান্তি সাহা', bengaliDistrict: 'উত্তর ২৪ পরগনা', portfolio: 'District Coordination (North 24 Pgs)', bengaliPortfolio: 'জেলা সমন্বয় (উত্তর ২৪ পরগনা)' },
   { slNo: 13, name: 'Debjit Podder', bengaliName: 'দেবজিৎ পোদ্দার', portfolio: 'Publications & Community Bulletin', bengaliPortfolio: 'মুখপত্র ও প্রকাশনা সেল' },
-  { slNo: 14, name: 'Swarnova Nayek', district: 'Howrah', bengaliName: 'স্বর্ণাভ নায়ক', bengaliDistrict: 'হাওড়া', portfolio: 'District Coordination (Howrah)', bengaliPortfolio: 'জেলা সমন্বয় (হাওড়া)' },
+  { slNo: 14, name: 'Swarnava Nayak', district: 'Howrah', bengaliName: 'স্বর্ণাভ নায়ক', bengaliDistrict: 'হাওড়া', portfolio: 'District Coordination (Howrah)', bengaliPortfolio: 'জেলা সমন্বয় (হাওড়া)' },
   { slNo: 15, name: 'Atindronath Shaw', bengaliName: 'অতীন্দ্রনাথ শ', portfolio: 'Legal Awareness & SC Rights Desk', bengaliPortfolio: 'আইনি সচেতনতা ও তপশিলি অধিকার' },
   { slNo: 16, name: 'Apu Saha', bengaliName: 'অপু সাহা', portfolio: 'Student Hostel Welfare & Amenities', bengaliPortfolio: 'ছাত্রাবাস কল্যাণ ও সুযোগ-সুবিধা' }
 ];
@@ -849,8 +849,8 @@ export const LEADERSHIP_MEMBERS = [
     imageUrl: DEFAULT_MEMBER_AVATAR
   },
   {
-    id: 'cm-swarnova-nayek',
-    name: 'Swarnova Nayek',
+    id: 'cm-swarnava-nayak',
+    name: 'Swarnava Nayak',
     district: 'Howrah',
     bengaliName: 'স্বর্ণাভ নায়ক',
     bengaliDistrict: 'হাওড়া',
@@ -860,7 +860,7 @@ export const LEADERSHIP_MEMBERS = [
     bio: 'Executive committee member coordinating youth initiatives, Social Help for Educational Purpose (Only for Our Community), and community outreach across Howrah.',
     bengaliBio: 'হাওড়া জেলার কার্যনির্বাহী সদস্য; তরুণ প্রজন্মকে সামাজিক কাজে উদ্বুদ্ধকরণ ও শিক্ষার উদ্দেশ্যে সামাজিক সহায়তার (শুধুমাত্র আমাদের সম্প্রদায়ের জন্য) সমন্বয়কারী।',
     contactNote: 'Howrah District Coordination',
-    imageUrl: DEFAULT_MEMBER_AVATAR
+    imageUrl: '/assets/aistudio/WhatsApp_Image_2026-12-05_at_10.31.09_PM_e16d4e1e.jpeg'
   },
   {
     id: 'cm-pijus-saha',

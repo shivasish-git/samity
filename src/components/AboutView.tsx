@@ -298,6 +298,7 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate }) => {
             const isSnehasishBiswas = member.id === 'exec-asst-sec-2';
             const isPijusSaha = member.id === 'cm-pijus-saha';
             const isHasiSaha = member.id === 'vp-hasi-saha';
+            const isSwarnavaNayak = member.id === 'cm-swarnava-nayak';
             const isDefaultAvatar = member.imageUrl === DEFAULT_MEMBER_AVATAR;
 
             return (
@@ -306,7 +307,7 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate }) => {
                 className="bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-200 hover:border-blue-900 hover:shadow-md transition-all flex flex-col justify-between"
               >
                 <div>
-                  <div className={`relative h-64 overflow-hidden ${isDefaultAvatar ? 'bg-[#dcdcdc]' : 'bg-gradient-to-tr from-slate-900 via-slate-800 to-blue-950'}`}>
+                  <div className={`relative h-64 overflow-hidden ${isDefaultAvatar ? 'bg-[#dcdcdc]' : isSwarnavaNayak ? 'bg-white' : 'bg-gradient-to-tr from-slate-900 via-slate-800 to-blue-950'}`}>
                     <img
                       src={member.imageUrl}
                       alt={isBengali ? member.bengaliName : member.name}
@@ -316,6 +317,8 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate }) => {
                           ? "w-full h-full object-contain object-top origin-top scale-[1.25] drop-shadow-xl opacity-95 transition-transform duration-300 group-hover:scale-[1.28]"
                           : isHasiSaha
                           ? "w-full h-full object-contain object-top origin-top scale-[1.2] drop-shadow-xl opacity-95 transition-transform duration-300 group-hover:scale-[1.23]"
+                          : isSwarnavaNayak
+                          ? "w-full h-full object-contain object-bottom pt-2 transition-transform duration-300"
                           : isPijusSaha
                           ? "w-full h-full object-contain object-center drop-shadow-xl opacity-95 transition-transform duration-300 group-hover:scale-105"
                           : isDefaultAvatar
@@ -324,7 +327,7 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate }) => {
                       }
                       referrerPolicy="no-referrer"
                     />
-                    <div className={`absolute inset-0 pointer-events-none ${isDefaultAvatar ? 'bg-gradient-to-t from-slate-900/25 via-transparent to-transparent' : 'bg-gradient-to-t from-slate-950/70 via-transparent to-transparent'}`}></div>
+                    <div className={`absolute inset-0 pointer-events-none ${isDefaultAvatar || isSwarnavaNayak ? 'bg-gradient-to-t from-slate-900/20 via-transparent to-transparent' : 'bg-gradient-to-t from-slate-950/70 via-transparent to-transparent'}`}></div>
                     
                     <div className="absolute top-3 inset-x-3 flex justify-end pointer-events-none">
                       <span className={`px-2.5 py-1 rounded-xl sm:rounded-full text-xs font-bold shadow-xs max-w-full text-right leading-tight ${
