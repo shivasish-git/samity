@@ -846,7 +846,7 @@ export const LEADERSHIP_MEMBERS = [
     bio: 'Executive committee member guiding community healthcare assistance, medical camps, and hostel student wellness.',
     bengaliBio: 'কার্যনির্বাহী সদস্য ও চিকিৎসক; গ্রামীণ শিক্ষার্থীদের স্বাস্থ্যসেবা ও সমাজের দুস্থ মানুষের চিকিৎসা সহায়তায় অগ্রণী।',
     contactNote: 'Healthcare & Medical Aid Desk',
-    imageUrl: DEFAULT_MEMBER_AVATAR
+    imageUrl: '/assets/aistudio/Dr._Pradip_Kumar_Mullick_24b591ce.png'
   },
   {
     id: 'cm-swarnava-nayak',
