@@ -860,7 +860,7 @@ export const LEADERSHIP_MEMBERS = [
     bio: 'Executive committee member coordinating youth initiatives, Social Help for Educational Purpose (Only for Our Community), and community outreach across Howrah.',
     bengaliBio: 'হাওড়া জেলার কার্যনির্বাহী সদস্য; তরুণ প্রজন্মকে সামাজিক কাজে উদ্বুদ্ধকরণ ও শিক্ষার উদ্দেশ্যে সামাজিক সহায়তার (শুধুমাত্র আমাদের সম্প্রদায়ের জন্য) সমন্বয়কারী।',
     contactNote: 'Howrah District Coordination',
-    imageUrl: '/assets/aistudio/WhatsApp_Image_2026-12-05_at_10.31.09_PM_e16d4e1e.jpeg'
+    imageUrl: '/assets/aistudio/Swarnava_Nayak_fc21a643.png'
   },
   {
     id: 'cm-pijus-saha',
